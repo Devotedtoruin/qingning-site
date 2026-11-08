@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" width="1200" height="580" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', 'WenQuanYi Zen Hei', sans-serif">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#cbd5e1" fill-opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="580" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="8" y="8" width="1184" height="564" rx="12" fill="url(#grid)"/>
+
+  <rect x="44" y="26" width="1112" height="72" rx="12" fill="#0f172a"/>
+  <rect x="64" y="44" width="6" height="36" rx="3" fill="#38bdf8"/>
+  <text x="84" y="58" fill="#f8fafc" font-size="19" font-weight="700">Docker 只读 Nginx 容器挂载 / 软链接原子切换与严格 404 路由架构</text>
+  <text x="84" y="82" fill="#94a3b8" font-size="13">容器内部零可写业务状态，通过宿主机 /srv/blog/releases/current 软链接实现零停机发版与秒级回滚</text>
+
+  <!-- Left Tree Panel -->
+  <rect x="44" y="124" width="356" height="340" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="64" y="154" fill="#0f172a" font-size="15" font-weight="700">宿主机 /srv/blog 目录树</text>
+  
+      <rect x="64" y="172" width="316" height="58" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+      <rect x="64" y="172" width="6" height="58" rx="3" fill="#0d9488"/>
+      <text x="82" y="196" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">releases/20260901-1015/</text>
+      <text x="82" y="216" fill="#475569" font-size="12">历史静态构建版本 A（完整保留）</text>
+    
+
+      <rect x="64" y="242" width="316" height="58" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+      <rect x="64" y="242" width="6" height="58" rx="3" fill="#0d9488"/>
+      <text x="82" y="266" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">releases/20260905-1430/</text>
+      <text x="82" y="286" fill="#475569" font-size="12">当前生效构建版本 B</text>
+    
+
+      <rect x="64" y="312" width="316" height="58" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+      <rect x="64" y="312" width="6" height="58" rx="3" fill="#0d9488"/>
+      <text x="82" y="336" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">releases/current -&gt; B</text>
+      <text x="82" y="356" fill="#475569" font-size="12">ln -sfn 原子软链接指向当前版本</text>
+    
+
+      <rect x="64" y="382" width="316" height="58" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+      <rect x="64" y="382" width="6" height="58" rx="3" fill="#0d9488"/>
+      <text x="82" y="406" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">conf/default.conf (:ro)</text>
+      <text x="82" y="426" fill="#475569" font-size="12">Nginx 路由 / 缓存与安全头配置</text>
+    
+
+  <!-- Right 3-Tier Stack -->
+  
+      <rect x="424" y="124" width="732" height="98" rx="12" fill="#f0fdfa" stroke="#5eead4" stroke-width="1.5"/>
+      <rect x="444" y="140" width="176" height="24" rx="6" fill="#ccfbf1"/>
+      <text x="532" y="156" text-anchor="middle" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">STEP 01 / ATOMIC SWITCH</text>
+      <text x="634" y="157" fill="#0f172a" font-size="15" font-weight="700">多版本目录校验与软链接原子切换</text>
+      <text x="444" y="184" fill="#334155" font-size="12.5">新构建产物上传至独立时间戳目录并核验 index.html 与 404.html 存在后，执行 ln -sfn 瞬间切换 current。</text>
+      <text x="444" y="206" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">$ ln -sfn /srv/blog/releases/20260905-1430 /srv/blog/releases/current</text>
+    
+
+      <rect x="424" y="238" width="732" height="98" rx="12" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.5"/>
+      <rect x="444" y="254" width="176" height="24" rx="6" fill="#e0f2fe"/>
+      <text x="532" y="270" text-anchor="middle" fill="#0369a1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">STEP 02 / READ-ONLY MOUNT</text>
+      <text x="634" y="271" fill="#0f172a" font-size="15" font-weight="700">Docker 容器只读挂载与最小权限隔离</text>
+      <text x="444" y="298" fill="#334155" font-size="12.5">容器开启 read_only: true 并移除多余 Linux Capabilities，静态站点目录与配置均以 :ro 只读方式挂载。</text>
+      <text x="444" y="320" fill="#0369a1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">volumes: [&quot;/srv/blog/releases/current:/usr/share/nginx/html:ro&quot;]</text>
+    
+
+      <rect x="424" y="352" width="732" height="98" rx="12" fill="#eef2ff" stroke="#a5b4fc" stroke-width="1.5"/>
+      <rect x="444" y="368" width="176" height="24" rx="6" fill="#e0e7ff"/>
+      <text x="532" y="384" text-anchor="middle" fill="#4338ca" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">STEP 03 / STRICT 404</text>
+      <text x="634" y="385" fill="#0f172a" font-size="15" font-weight="700">Nginx 严格 404 状态码返回与平滑重载</text>
+      <text x="444" y="412" fill="#334155" font-size="12.5">使用 try_files $uri $uri/ =404 杜绝软 404（200 OK 返回错误页），配合 error_page 404 渲染自定义页面。</text>
+      <text x="444" y="434" fill="#4338ca" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">location / { try_files $uri $uri/ =404; } error_page 404 /404.html;</text>
+    
+
+  <!-- Footer -->
+  <rect x="44" y="484" width="1112" height="64" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <circle cx="72" cy="516" r="6" fill="#0284c7"/>
+  <text x="90" y="510" fill="#0f172a" font-size="13" font-weight="600">部署基线：静态容器绝不开启目录自动索引（autoindex off），缺失路径必须返回真实 HTTP 404 状态码</text>
+  <text x="90" y="532" fill="#0369a1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Container FS: Read-Only (:ro) | Missing Route: HTTP 404 | Rollback: Instant</text>
+</svg>

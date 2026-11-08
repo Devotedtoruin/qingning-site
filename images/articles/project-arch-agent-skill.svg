@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', 'WenQuanYi Zen Hei', sans-serif">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#cbd5e1" fill-opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="440" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="8" y="8" width="1184" height="424" rx="12" fill="url(#grid)"/>
+
+  <rect x="44" y="24" width="1112" height="72" rx="12" fill="#0f172a"/>
+  <rect x="64" y="42" width="6" height="36" rx="3" fill="#2dd4bf"/>
+  <text x="84" y="56" fill="#f8fafc" font-size="18.5" font-weight="700">AI Agent 技能包（Skill）上下文按需加载与代码审查执行架构</text>
+  <text x="84" y="80" fill="#94a3b8" font-size="13">将领域规范拆分为可按需读取的模块化参考文档，结合 AST 扫描与命令行工具输出可验证结果</text>
+  <text x="1132" y="56" text-anchor="end" fill="#2dd4bf" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">AI AGENT &amp; SKILL PIPELINE</text>
+
+  
+      <g>
+        <rect x="44" y="118" width="352" height="224" rx="12" fill="#ffffff" stroke="#2dd4bf" stroke-width="1.5"/>
+        <rect x="44" y="118" width="352" height="40" rx="12" fill="#0f172a"/>
+        <text x="62" y="143" fill="#2dd4bf" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">01 / CONTEXT LOADER</text>
+        <text x="62" y="184" fill="#0f172a" font-size="15.5" font-weight="700">规则路由与按需上下文装载</text>
+        <text x="62" y="210" fill="#475569" font-size="12.5">读取 SKILL.md 入口声明，仅加载当前任务匹配的细分参考文档，避免塞满上下文窗口。</text>
+        <rect x="60" y="228" width="320" height="44" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+        <text x="72" y="255" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">SKILL.md -&gt; references/*.md</text>
+        <rect x="60" y="282" width="320" height="44" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+        <text x="72" y="309" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">✓ 按框架与任务类型精准挂载规则</text>
+      </g>
+      
+        <line x1="396" y1="230" x2="424" y2="230" stroke="#2dd4bf" stroke-width="2.2"/>
+        <polygon points="424,230 415,225 415,235" fill="#2dd4bf"/>
+      
+    
+
+      <g>
+        <rect x="424" y="118" width="352" height="224" rx="12" fill="#ffffff" stroke="#2dd4bf" stroke-width="1.5"/>
+        <rect x="424" y="118" width="352" height="40" rx="12" fill="#0f172a"/>
+        <text x="442" y="143" fill="#2dd4bf" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">02 / AST &amp; TOOL EXEC</text>
+        <text x="442" y="184" fill="#0f172a" font-size="15.5" font-weight="700">源码扫描与确定性工具调用</text>
+        <text x="442" y="210" fill="#475569" font-size="12.5">调用本地 CLI / 正则/AST 搜索或平台自动化接口检查代码与界面状态，拒绝凭空猜测。</text>
+        <rect x="440" y="228" width="320" height="44" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+        <text x="452" y="255" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">ripgrep / AST / OS Automation</text>
+        <rect x="440" y="282" width="320" height="44" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+        <text x="452" y="309" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">✓ 定位具体文件 path:line 与偏差项</text>
+      </g>
+      
+        <line x1="776" y1="230" x2="804" y2="230" stroke="#2dd4bf" stroke-width="2.2"/>
+        <polygon points="804,230 795,225 795,235" fill="#2dd4bf"/>
+      
+    
+
+      <g>
+        <rect x="804" y="118" width="352" height="224" rx="12" fill="#ffffff" stroke="#2dd4bf" stroke-width="1.5"/>
+        <rect x="804" y="118" width="352" height="40" rx="12" fill="#0f172a"/>
+        <text x="822" y="143" fill="#2dd4bf" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">03 / VERIFIED OUTPUT</text>
+        <text x="822" y="184" fill="#0f172a" font-size="15.5" font-weight="700">结构化报告与修复后回归验证</text>
+        <text x="822" y="210" fill="#475569" font-size="12.5">输出包含问题出处 / 规范依据与目标框架修复代码的报告，并运行测试确认修改生效。</text>
+        <rect x="820" y="228" width="320" height="44" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+        <text x="832" y="255" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Issue + Guideline Ref + Patch</text>
+        <rect x="820" y="282" width="320" height="44" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+        <text x="832" y="309" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">✓ 修复结果可复核 / 可回归测试</text>
+      </g>
+      
+    
+
+  <rect x="44" y="356" width="1112" height="60" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <circle cx="72" cy="386" r="5.5" fill="#2dd4bf"/>
+  <text x="90" y="380" fill="#0f172a" font-size="12.5" font-weight="600">适用范围：AI Skill 规则集 / UI/UX 自动审查 / 知识蒸馏与上下文治理类开源项目</text>
+  <text x="90" y="402" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Host: Claude Code / Cursor / Codex | Format: Modular SKILL.md</text>
+</svg>

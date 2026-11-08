@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" width="1200" height="580" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', 'WenQuanYi Zen Hei', sans-serif">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#cbd5e1" fill-opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="580" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="8" y="8" width="1184" height="564" rx="12" fill="url(#grid)"/>
+
+  <rect x="44" y="26" width="1112" height="72" rx="12" fill="#0f172a"/>
+  <rect x="64" y="44" width="6" height="36" rx="3" fill="#38bdf8"/>
+  <text x="84" y="58" fill="#f8fafc" font-size="19" font-weight="700">Linux FHS 标准目录结构 / POSIX 权限位模型与 systemd 守护进程管理</text>
+  <text x="84" y="82" fill="#94a3b8" font-size="13">遵循标准目录划分存放配置 / 站点产物与日志，按最小权限原则设置 755/644/600 权限位</text>
+
+  <!-- Left Tree Panel -->
+  <rect x="44" y="124" width="356" height="340" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="64" y="154" fill="#0f172a" font-size="15" font-weight="700">FHS 核心目录职责划分</text>
+  
+      <rect x="64" y="172" width="316" height="58" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+      <rect x="64" y="172" width="6" height="58" rx="3" fill="#0d9488"/>
+      <text x="82" y="196" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">/etc/{ssh,nginx,systemd}</text>
+      <text x="82" y="216" fill="#475569" font-size="12">系统与守护进程静态配置文件</text>
+    
+
+      <rect x="64" y="242" width="316" height="58" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+      <rect x="64" y="242" width="6" height="58" rx="3" fill="#0d9488"/>
+      <text x="82" y="266" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">/srv/blog 或 /var/www</text>
+      <text x="82" y="286" fill="#475569" font-size="12">对外提供服务的站点版本产物</text>
+    
+
+      <rect x="64" y="312" width="316" height="58" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+      <rect x="64" y="312" width="6" height="58" rx="3" fill="#0d9488"/>
+      <text x="82" y="336" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">/var/log/{nginx,journal}</text>
+      <text x="82" y="356" fill="#475569" font-size="12">按周期切分轮转的运行日志</text>
+    
+
+      <rect x="64" y="382" width="316" height="58" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+      <rect x="64" y="382" width="6" height="58" rx="3" fill="#0d9488"/>
+      <text x="82" y="406" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">/usr/local/bin/</text>
+      <text x="82" y="426" fill="#475569" font-size="12">自定义发布与健康检查脚本 (755)</text>
+    
+
+  <!-- Right 3-Tier Stack -->
+  
+      <rect x="424" y="124" width="732" height="98" rx="12" fill="#f0fdfa" stroke="#5eead4" stroke-width="1.5"/>
+      <rect x="444" y="140" width="176" height="24" rx="6" fill="#ccfbf1"/>
+      <text x="532" y="156" text-anchor="middle" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">MODEL 01 / POSIX PERMS</text>
+      <text x="634" y="157" fill="#0f172a" font-size="15" font-weight="700">用户组归属与文件/目录 rwx 权限位语义区分</text>
+      <text x="444" y="184" fill="#334155" font-size="12.5">目录必须具备 x (1) 权限才允许进程穿越访问子文件；静态网页设为 644 只读，SSH 私钥严格设为 600。</text>
+      <text x="444" y="206" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">$ find /srv/blog -type d -exec chmod 755 {} + &amp;&amp; find /srv/blog -type f -exec chmod 644 {} +</text>
+    
+
+      <rect x="424" y="238" width="732" height="98" rx="12" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.5"/>
+      <rect x="444" y="254" width="176" height="24" rx="6" fill="#e0f2fe"/>
+      <text x="532" y="270" text-anchor="middle" fill="#0369a1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">MODEL 02 / SIGNALS</text>
+      <text x="634" y="271" fill="#0f172a" font-size="15" font-weight="700">进程信号机制与已删除文件句柄释放（SIGHUP / SIGUSR1）</text>
+      <text x="444" y="298" fill="#334155" font-size="12.5">SIGHUP (1) 触发 Nginx 平滑重载配置不断连；SIGUSR1 (10) 通知进程重新打开日志文件以释放旧磁盘块。</text>
+      <text x="444" y="320" fill="#0369a1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">$ sudo systemctl reload nginx  # 等同于向 Master 进程发送 kill -HUP</text>
+    
+
+      <rect x="424" y="352" width="732" height="98" rx="12" fill="#eef2ff" stroke="#a5b4fc" stroke-width="1.5"/>
+      <rect x="444" y="368" width="176" height="24" rx="6" fill="#e0e7ff"/>
+      <text x="532" y="384" text-anchor="middle" fill="#4338ca" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">MODEL 03 / SYSTEMD</text>
+      <text x="634" y="385" fill="#0f172a" font-size="15" font-weight="700">systemd 服务单元编排与 journalctl 结构化日志检索</text>
+      <text x="444" y="412" fill="#334155" font-size="12.5">通过 After=network-online.target 与 Restart=on-failure 托管常驻服务，利用 journalctl 按时间与级别过滤日志。</text>
+      <text x="444" y="434" fill="#4338ca" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">$ sudo journalctl -u nginx.service --since &quot;1 hour ago&quot; -p err --no-pager</text>
+    
+
+  <!-- Footer -->
+  <rect x="44" y="484" width="1112" height="64" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <circle cx="72" cy="516" r="6" fill="#0284c7"/>
+  <text x="90" y="510" fill="#0f172a" font-size="13" font-weight="600">日常运维基线：禁止对网站目录执行 chmod -R 777；删除大日志后若 df 空间未释放，用 lsof +L1 检查进程句柄</text>
+  <text x="90" y="532" fill="#0369a1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Dirs: 0755 | Static Files: 0644 | SSH Keys: 0600 | Reload: SIGHUP</text>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', 'WenQuanYi Zen Hei', sans-serif">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#cbd5e1" fill-opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="440" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="8" y="8" width="1184" height="424" rx="12" fill="url(#grid)"/>
+
+  <rect x="44" y="24" width="1112" height="72" rx="12" fill="#0f172a"/>
+  <rect x="64" y="42" width="6" height="36" rx="3" fill="#10b981"/>
+  <text x="84" y="56" fill="#f8fafc" font-size="18.5" font-weight="700">开源替代工具本地核心引擎 / 局域网直连与零遥测数据持久化架构</text>
+  <text x="84" y="80" fill="#94a3b8" font-size="13">去除商业软件的云端账号强制绑定与后台常驻遥测，在本地文件系统与局域网内完成高频工作流</text>
+  <text x="1132" y="56" text-anchor="end" fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">LOCAL-FIRST DESKTOP &amp; CLI TOOL</text>
+
+  
+      <g>
+        <rect x="44" y="118" width="352" height="224" rx="12" fill="#ffffff" stroke="#10b981" stroke-width="1.5"/>
+        <rect x="44" y="118" width="352" height="40" rx="12" fill="#0f172a"/>
+        <text x="62" y="143" fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">01 / INTERACTION</text>
+        <text x="62" y="184" fill="#0f172a" font-size="15.5" font-weight="700">原生快捷键与无干扰交互层</text>
+        <text x="62" y="210" fill="#475569" font-size="12.5">提供全局热键呼出 / 命令行参数解析或手绘白板画布，启动即用且不强制登录云端账号。</text>
+        <rect x="60" y="228" width="320" height="44" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+        <text x="72" y="255" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Global Hotkey / CLI Flags / Canvas</text>
+        <rect x="60" y="282" width="320" height="44" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+        <text x="72" y="309" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">✓ 毫秒级冷启动，无广告与弹窗干扰</text>
+      </g>
+      
+        <line x1="396" y1="230" x2="424" y2="230" stroke="#10b981" stroke-width="2.2"/>
+        <polygon points="424,230 415,225 415,235" fill="#10b981"/>
+      
+    
+
+      <g>
+        <rect x="424" y="118" width="352" height="224" rx="12" fill="#ffffff" stroke="#10b981" stroke-width="1.5"/>
+        <rect x="424" y="118" width="352" height="40" rx="12" fill="#0f172a"/>
+        <text x="442" y="143" fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">02 / LOCAL ENGINE</text>
+        <text x="442" y="184" fill="#0f172a" font-size="15.5" font-weight="700">本地沙箱计算与局域网加密直连</text>
+        <text x="442" y="210" fill="#475569" font-size="12.5">在本地进程内执行文档 OCR / 音视频混流 / 格式转换或基于 mDNS + TLS 的局域网点对点传输。</text>
+        <rect x="440" y="228" width="320" height="44" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+        <text x="452" y="255" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Local IPC / mDNS UDP + HTTPS P2P</text>
+        <rect x="440" y="282" width="320" height="44" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+        <text x="452" y="309" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">✓ 流量不经过第三方中转服务器</text>
+      </g>
+      
+        <line x1="776" y1="230" x2="804" y2="230" stroke="#10b981" stroke-width="2.2"/>
+        <polygon points="804,230 795,225 795,235" fill="#10b981"/>
+      
+    
+
+      <g>
+        <rect x="804" y="118" width="352" height="224" rx="12" fill="#ffffff" stroke="#10b981" stroke-width="1.5"/>
+        <rect x="804" y="118" width="352" height="40" rx="12" fill="#0f172a"/>
+        <text x="822" y="143" fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">03 / OPEN STORAGE</text>
+        <text x="822" y="184" fill="#0f172a" font-size="15.5" font-weight="700">开放文件格式与自控持久化</text>
+        <text x="822" y="210" fill="#475569" font-size="12.5">产物直接保存为本地磁盘上的 Markdown / JSON / PDF 或 MP4 文件，随时可备份 / 可迁移。</text>
+        <rect x="820" y="228" width="320" height="44" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+        <text x="832" y="255" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Local Disk / SQLite / Git-Friendly</text>
+        <rect x="820" y="282" width="320" height="44" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+        <text x="832" y="309" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">✓ 100% 数据自持，零厂商锁定风险</text>
+      </g>
+      
+    
+
+  <rect x="44" y="356" width="1112" height="60" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <circle cx="72" cy="386" r="5.5" fill="#10b981"/>
+  <text x="90" y="380" fill="#0f172a" font-size="12.5" font-weight="600">适用范围：局域网互传（LocalSend） / 文档归档（Paperless-ngx） / 白板（Excalidraw）与系统效率工具集</text>
+  <text x="90" y="402" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Privacy: Local-First / Zero Telemetry | Formats: Open Standard</text>
+</svg>

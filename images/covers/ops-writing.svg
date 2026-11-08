@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="t d">
+  <title id="t">技术写作规范、矢量图解与暂存区隐私门禁</title>
+  <desc id="d">受控标签词表、SVG 架构图哈希契约、内链检查与 Git Pre-commit 隐私拦截</desc>
+  <rect width="1200" height="680" fill="#0f172a"/>
+  <g stroke="#1e293b" stroke-width="1">
+    <line x1="0" y1="136" x2="1200" y2="136"/>
+    <line x1="0" y1="272" x2="1200" y2="272"/>
+    <line x1="0" y1="408" x2="1200" y2="408"/>
+    <line x1="0" y1="544" x2="1200" y2="544"/>
+    <line x1="300" y1="0" x2="300" y2="680"/>
+    <line x1="600" y1="0" x2="600" y2="680"/>
+    <line x1="900" y1="0" x2="900" y2="680"/>
+  </g>
+  <rect x="80" y="96" width="1040" height="488" rx="20" fill="#131d31" stroke="#334155" stroke-width="2"/>
+  <rect x="120" y="168" width="290" height="220" rx="12" fill="#0f172a" stroke="#0d9488" stroke-width="2"/>
+  <text x="265" y="218" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#2dd4bf" text-anchor="middle">1. 元数据与标签词表</text>
+  <text x="265" y="262" font-family="monospace" font-size="16" fill="#cbd5e1" text-anchor="middle">tag-vocabulary.json</text>
+  <text x="265" y="298" font-family="monospace" font-size="16" fill="#94a3b8" text-anchor="middle">最多 4 个受控技术标签</text>
+  <text x="265" y="334" font-family="monospace" font-size="16" fill="#34d399" text-anchor="middle">杜绝同义标签碎片化</text>
+  <rect x="455" y="168" width="290" height="220" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+  <text x="600" y="218" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#38bdf8" text-anchor="middle">2. 矢量图与版权台账</text>
+  <text x="600" y="262" font-family="monospace" font-size="16" fill="#cbd5e1" text-anchor="middle">article-diagrams.json</text>
+  <text x="600" y="298" font-family="monospace" font-size="16" fill="#94a3b8" text-anchor="middle">SHA-256 与字节精确校验</text>
+  <text x="600" y="334" font-family="monospace" font-size="16" fill="#38bdf8" text-anchor="middle">project_media.yml 溯源</text>
+  <rect x="790" y="168" width="290" height="220" rx="12" fill="#0f172a" stroke="#f59e0b" stroke-width="2"/>
+  <text x="935" y="218" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#fbbf24" text-anchor="middle">3. 暂存区隐私拦截</text>
+  <text x="935" y="262" font-family="monospace" font-size="16" fill="#cbd5e1" text-anchor="middle">.githooks/pre-commit</text>
+  <text x="935" y="298" font-family="monospace" font-size="16" fill="#94a3b8" text-anchor="middle">拦截私钥、Token 与 .env</text>
+  <text x="935" y="334" font-family="monospace" font-size="16" fill="#fbbf24" text-anchor="middle">命令统一使用安全占位符</text>
+  <text x="600" y="498" font-family="system-ui, sans-serif" font-size="26" font-weight="700" fill="#f8fafc" text-anchor="middle">第 06 篇 · 技术写作规范、SVG 图解与隐私扫描门禁</text>
+</svg>

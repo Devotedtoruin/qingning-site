@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" width="1200" height="580" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', 'WenQuanYi Zen Hei', sans-serif">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#cbd5e1" fill-opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="580" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="8" y="8" width="1184" height="564" rx="12" fill="url(#grid)"/>
+
+  <rect x="44" y="24" width="1112" height="72" rx="12" fill="#0f172a"/>
+  <rect x="64" y="42" width="6" height="36" rx="3" fill="#f59e0b"/>
+  <text x="84" y="56" fill="#f8fafc" font-size="19" font-weight="700">Web 服务异常自底向上六层排查矩阵（DNS -&gt; TCP -&gt; TLS -&gt; Nginx -&gt; Docker -&gt; Kernel）</text>
+  <text x="84" y="80" fill="#94a3b8" font-size="13">拒绝盲目重启服务器，按网络接入 / 网关路由 / 容器挂载与宿主机内核资源的顺序逐层缩小故障范围</text>
+
+  
+      <g>
+        <rect x="44" y="118" width="352" height="154" rx="12" fill="#ffffff" stroke="#0d9488" stroke-width="1.5"/>
+        <rect x="44" y="118" width="352" height="36" rx="12" fill="#f0fdfa"/>
+        <text x="60" y="141" fill="#0d9488" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">LAYER 01 / DNS</text>
+        <text x="140" y="141" fill="#0f172a" font-size="14" font-weight="700">域名权威解析与缓存核验</text>
+        <text x="60" y="180" fill="#334155" font-size="12.5">浏览器提示 DNS_PROBE_FINISHED_NXDOMAIN 或解析到旧 IP</text>
+        <rect x="58" y="196" width="324" height="32" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+        <text x="68" y="217" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">dig +short @8.8.8.8 qingning.co A</text>
+        <text x="60" y="252" fill="#0d9488" font-size="12" font-weight="600">✓ 核对 A/AAAA 记录与域名实名/续费状态</text>
+      </g>
+    
+
+      <g>
+        <rect x="424" y="118" width="352" height="154" rx="12" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+        <rect x="424" y="118" width="352" height="36" rx="12" fill="#f0f9ff"/>
+        <text x="440" y="141" fill="#0284c7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">LAYER 02 / TCP</text>
+        <text x="520" y="141" fill="#0f172a" font-size="14" font-weight="700">端口监听与防火墙放行</text>
+        <text x="440" y="180" fill="#334155" font-size="12.5">Connection refused（进程未监听）或 Timed out（防火墙丢包）</text>
+        <rect x="438" y="196" width="324" height="32" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+        <text x="448" y="217" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">sudo ss -tulpn | grep -E &quot;:(80|443)&quot;</text>
+        <text x="440" y="252" fill="#0284c7" font-size="12" font-weight="600">✓ 核查 UFW 规则与云厂商安全组入站策略</text>
+      </g>
+    
+
+      <g>
+        <rect x="804" y="118" width="352" height="154" rx="12" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5"/>
+        <rect x="804" y="118" width="352" height="36" rx="12" fill="#eef2ff"/>
+        <text x="820" y="141" fill="#4f46e5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">LAYER 03 / TLS</text>
+        <text x="900" y="141" fill="#0f172a" font-size="14" font-weight="700">HTTPS 证书链与有效期核验</text>
+        <text x="820" y="180" fill="#334155" font-size="12.5">ERR_CERT_DATE_INVALID 或中间证书缺失导致移动端报错</text>
+        <rect x="818" y="196" width="324" height="32" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+        <text x="828" y="217" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">openssl s_client -connect host:443 -servername host</text>
+        <text x="820" y="252" fill="#4f46e5" font-size="12" font-weight="600">✓ 确保部署 fullchain.cer 并在续期后 reload</text>
+      </g>
+    
+
+      <g>
+        <rect x="44" y="294" width="352" height="154" rx="12" fill="#ffffff" stroke="#059669" stroke-width="1.5"/>
+        <rect x="44" y="294" width="352" height="36" rx="12" fill="#ecfdf5"/>
+        <text x="60" y="317" fill="#059669" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">LAYER 04 / NGINX</text>
+        <text x="140" y="317" fill="#0f172a" font-size="14" font-weight="700">网关配置与 403/404/502 定位</text>
+        <text x="60" y="356" fill="#334155" font-size="12.5">403 权限不足 / 404 路径映射偏差或 502 上游未响应</text>
+        <rect x="58" y="372" width="324" height="32" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+        <text x="68" y="393" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">docker exec blog-nginx nginx -T &amp;&amp; tail error.log</text>
+        <text x="60" y="428" fill="#059669" font-size="12" font-weight="600">✓ 核对 root 挂载路径与父目录 755 (x) 权限</text>
+      </g>
+    
+
+      <g>
+        <rect x="424" y="294" width="352" height="154" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+        <rect x="424" y="294" width="352" height="36" rx="12" fill="#f5f3ff"/>
+        <text x="440" y="317" fill="#7c3aed" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">LAYER 05 / DOCKER</text>
+        <text x="520" y="317" fill="#0f172a" font-size="14" font-weight="700">容器状态 / 挂载卷与退出码</text>
+        <text x="440" y="356" fill="#334155" font-size="12.5">容器陷入 Restarting 循环或 ExitCode 137 (OOMKilled)</text>
+        <rect x="438" y="372" width="324" height="32" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+        <text x="448" y="393" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">docker ps -a &amp;&amp; docker logs --tail 50 blog-nginx</text>
+        <text x="440" y="428" fill="#7c3aed" font-size="12" font-weight="600">✓ 检查配置文件语法与宿主机绑定挂载路径</text>
+      </g>
+    
+
+      <g>
+        <rect x="804" y="294" width="352" height="154" rx="12" fill="#ffffff" stroke="#e11d48" stroke-width="1.5"/>
+        <rect x="804" y="294" width="352" height="36" rx="12" fill="#fff1f2"/>
+        <text x="820" y="317" fill="#e11d48" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">LAYER 06 / KERNEL</text>
+        <text x="900" y="317" fill="#0f172a" font-size="14" font-weight="700">磁盘容量 / Inode 与内核 OOM</text>
+        <text x="820" y="356" fill="#334155" font-size="12.5">No space left on device 或 SSH 缓慢 / 进程无故被杀</text>
+        <rect x="818" y="372" width="324" height="32" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+        <text x="828" y="393" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">df -h &amp;&amp; df -i &amp;&amp; sudo lsof +L1 &amp;&amp; dmesg -T</text>
+        <text x="820" y="428" fill="#e11d48" font-size="12" font-weight="600">✓ 释放被占用已删日志句柄并清理过期构建版本</text>
+      </g>
+    
+
+  <rect x="44" y="484" width="1112" height="64" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <circle cx="72" cy="516" r="6" fill="#d97706"/>
+  <text x="90" y="510" fill="#0f172a" font-size="13" font-weight="600">排障顺序：先花 30 秒通过 dig / curl -Iv / ss 判断故障落在哪一层，再针对该层读取对应的日志与配置</text>
+  <text x="90" y="532" fill="#b45309" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Order: L1 DNS -&gt; L2 TCP -&gt; L3 TLS -&gt; L4 Nginx -&gt; L5 Docker -&gt; L6 Host</text>
+</svg>

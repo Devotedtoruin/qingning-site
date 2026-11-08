@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="/feed.xsl"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>青柠小站</title>
+  <subtitle>收录偶然遇到的有趣事物。</subtitle>
+  <link href="https://qingning.co/atom.xml" rel="self"/>
+  <link href="https://qingning.co/"/>
+  <updated>2026-10-10T11:09:20.000Z</updated>
+  <id>https://qingning.co/</id>
+  <author><name>青柠小站</name></author>
+  <entry>
+    <title>house-plan-designer：把户型图变成可交互 2D/3D 装修设计网页的 Skill</title>
+    <link href="https://qingning.co/posts/project-house-plan-designer/"/>
+    <id>https://qingning.co/posts/project-house-plan-designer/</id>
+    <published>2026-10-05T11:34:36.000Z</published>
+    <updated>2026-10-10T11:09:20.000Z</updated>
+    <summary type="text">把户型图变成可交互 2D/3D 装修设计网页的 Skill。</summary>
+  </entry>
+  <entry>
+    <title>女娲.skill：蒸馏一个人的思维方式、决策启发式和表达 DNA 的 Skill</title>
+    <link href="https://qingning.co/posts/project-nuwa-skill/"/>
+    <id>https://qingning.co/posts/project-nuwa-skill/</id>
+    <published>2026-10-05T08:25:29.000Z</published>
+    <updated>2026-10-09T13:47:03.000Z</updated>
+    <summary type="text">蒸馏一个人的思维方式、决策启发式和表达 DNA 的 Skill。</summary>
+  </entry>
+  <entry>
+    <title>huashu-mac-use：让 Agent 操作 macOS 原生应用的 Skill</title>
+    <link href="https://qingning.co/posts/project-huashu-mac-use/"/>
+    <id>https://qingning.co/posts/project-huashu-mac-use/</id>
+    <published>2026-10-04T09:20:16.000Z</published>
+    <updated>2026-10-06T11:49:33.000Z</updated>
+    <summary type="text">让 Agent 操作 macOS 原生应用的 Skill。</summary>
+  </entry>
+  <entry>
+    <title>huashu-chrome：让 Agent 操控带登录态 Chrome 的 MCP 插件</title>
+    <link href="https://qingning.co/posts/project-huashu-chrome/"/>
+    <id>https://qingning.co/posts/project-huashu-chrome/</id>
+    <published>2026-10-04T00:17:37.000Z</published>
+    <updated>2026-10-06T00:53:55.000Z</updated>
+    <summary type="text">让 Agent 操控带登录态 Chrome 的 MCP 插件。</summary>
+  </entry>
+  <entry>
+    <title>Web 服务故障排查清单：从 DNS、TCP、TLS 到容器与磁盘的六层诊断流程</title>
+    <link href="https://qingning.co/posts/10-production-troubleshooting-checklist/"/>
+    <id>https://qingning.co/posts/10-production-troubleshooting-checklist/</id>
+    <published>2026-10-03T12:45:12.000Z</published>
+    <updated>2026-10-05T07:27:08.000Z</updated>
+    <summary type="text">当站点出现无法访问、证书报错或 403/502 异常时，按 DNS、TCP 连通性、宿主机监听、Nginx 网关、Docker 容器与内核资源的顺序逐层定位根因。</summary>
+  </entry>
+  <entry>
+    <title>huashu-art-motion：35 种艺术风格、9 种解说语法的代码动画 Skill</title>
+    <link href="https://qingning.co/posts/project-huashu-art-motion/"/>
+    <id>https://qingning.co/posts/project-huashu-art-motion/</id>
+    <published>2026-10-03T12:09:29.000Z</published>
+    <updated>2026-10-06T09:32:17.000Z</updated>
+    <summary type="text">35 种艺术风格、9 种解说语法的代码动画 Skill。</summary>
+  </entry>
+  <entry>
+    <title>Huashu Design：Claude Code 里的 HTML 原生设计 Skill</title>
+    <link href="https://qingning.co/posts/project-huashu-design/"/>
+    <id>https://qingning.co/posts/project-huashu-design/</id>
+    <published>2026-10-03T00:53:45.000Z</published>
+    <updated>2026-10-06T22:59:20.000Z</updated>
+    <summary type="text">Claude Code 里的 HTML 原生设计 Skill，做高保真原型和可交付页面。</summary>
+  </entry>
+  <entry>
+    <title>FanBox：把文件、终端和改动放进一个驾驶舱</title>
+    <link href="https://qingning.co/posts/project-fanbox/"/>
+    <id>https://qingning.co/posts/project-fanbox/</id>
+    <published>2026-10-02T09:56:48.000Z</published>
+    <updated>2026-10-06T07:33:06.000Z</updated>
+    <summary type="text">vibe coding 驾驶舱：文件、终端和改动一起看。</summary>
+  </entry>
+  <entry>
+    <title>lieflat-less-ai-tone：基于 283 万字中文语料的去 AI 味 Skill</title>
+    <link href="https://qingning.co/posts/project-lieflat-less-ai-tone/"/>
+    <id>https://qingning.co/posts/project-lieflat-less-ai-tone/</id>
+    <published>2026-10-02T01:51:09.000Z</published>
+    <updated>2026-10-06T04:08:37.000Z</updated>
+    <summary type="text">基于 283 万字中文语料的去 AI 味 Skill。</summary>
+  </entry>
+  <entry>
+    <title>image-to-code：把 UI 截图、设计稿或 Figma 导出还原成自适应代码和透明切图的 Codex Skill</title>
+    <link href="https://qingning.co/posts/project-image-to-code/"/>
+    <id>https://qingning.co/posts/project-image-to-code/</id>
+    <published>2026-10-01T08:53:21.000Z</published>
+    <updated>2026-10-06T12:38:27.000Z</updated>
+    <summary type="text">把 UI 截图、设计稿或 Figma 导出还原成自适应代码和透明切图的 Codex Skill。</summary>
+  </entry>
+  <entry>
+    <title>Linux 容器无人值守运维：故障自愈、Logrotate 日志轮转与原子发布脚本</title>
+    <link href="https://qingning.co/posts/09-container-recovery-log-rotation-shell/"/>
+    <id>https://qingning.co/posts/09-container-recovery-log-rotation-shell/</id>
+    <published>2026-10-01T08:33:29.000Z</published>
+    <updated>2026-10-03T03:19:50.000Z</updated>
+    <summary type="text">配置 Docker 容器开机自启与健康检查，使用宿主机 logrotate 配合 USR1 信号按日切分 Nginx 日志，并编写支持秒级回滚的 Bash 发布脚本。</summary>
+  </entry>
+  <entry>
+    <title>last30days：跨平台检索最近 30 天信息并汇总的 Agent Skill</title>
+    <link href="https://qingning.co/posts/project-last30days/"/>
+    <id>https://qingning.co/posts/project-last30days/</id>
+    <published>2026-10-01T07:18:50.000Z</published>
+    <updated>2026-10-03T14:05:27.000Z</updated>
+    <summary type="text">跨平台检索最近 30 天信息并汇总的 Agent Skill。</summary>
+  </entry>
+  <entry>
+    <title>i-have-adhd：让 Agent 先给动作、再解释的反啰嗦 Skill</title>
+    <link href="https://qingning.co/posts/project-i-have-adhd/"/>
+    <id>https://qingning.co/posts/project-i-have-adhd/</id>
+    <published>2026-09-30T11:46:54.000Z</published>
+    <updated>2026-10-03T14:54:02.000Z</updated>
+    <summary type="text">让 Agent 先给动作、再解释的反啰嗦 Skill。</summary>
+  </entry>
+  <entry>
+    <title>caveman：压缩日志、表格和测试输出的 token 优化 Skill</title>
+    <link href="https://qingning.co/posts/project-caveman/"/>
+    <id>https://qingning.co/posts/project-caveman/</id>
+    <published>2026-09-30T03:37:15.000Z</published>
+    <updated>2026-10-05T08:09:56.000Z</updated>
+    <summary type="text">压缩日志、表格和测试输出的 token 优化 Skill。</summary>
+  </entry>
+  <entry>
+    <title>archify：把代码库、需求或计划转成可交互架构图的 Agent Skill</title>
+    <link href="https://qingning.co/posts/project-archify/"/>
+    <id>https://qingning.co/posts/project-archify/</id>
+    <published>2026-09-29T11:06:34.000Z</published>
+    <updated>2026-10-03T18:22:54.000Z</updated>
+    <summary type="text">把代码库、需求或计划转成可交互架构图的 Agent Skill。</summary>
+  </entry>
+  <entry>
+    <title>使用 Docker Compose 与 Nginx 部署静态站点：HTTPS 卸载、缓存与安全响应头</title>
+    <link href="https://qingning.co/posts/08-docker-nginx-container-hosting/"/>
+    <id>https://qingning.co/posts/08-docker-nginx-container-hosting/</id>
+    <published>2026-09-29T06:50:11.000Z</published>
+    <updated>2026-10-01T13:08:34.000Z</updated>
+    <summary type="text">编写生产级 compose.yaml 与 Nginx 配置文件，以只读卷挂载静态产物与 ECC 证书，配置分级缓存、真实 404 状态码与安全响应头。</summary>
+  </entry>
+  <entry>
+    <title>taste-skill：给 coding agent 艺术方向、参考图和浏览器检查能力的设计 Skill</title>
+    <link href="https://qingning.co/posts/project-taste-skill/"/>
+    <id>https://qingning.co/posts/project-taste-skill/</id>
+    <published>2026-09-29T03:23:23.000Z</published>
+    <updated>2026-10-02T05:08:56.000Z</updated>
+    <summary type="text">给 coding agent 艺术方向、参考图和浏览器检查能力的设计 Skill。</summary>
+  </entry>
+  <entry>
+    <title>Apple Design Skill：基于 Apple HIG 的跨平台 UI/UX 审查 Skill</title>
+    <link href="https://qingning.co/posts/project-apple-design-skill/"/>
+    <id>https://qingning.co/posts/project-apple-design-skill/</id>
+    <published>2026-09-28T08:45:33.000Z</published>
+    <updated>2026-09-30T06:59:50.000Z</updated>
+    <summary type="text">基于 Apple HIG 的跨平台 UI/UX 审查 Skill。</summary>
+  </entry>
+  <entry>
+    <title>Impeccable：一套设计语言和 61 条检测规则</title>
+    <link href="https://qingning.co/posts/project-impeccable/"/>
+    <id>https://qingning.co/posts/project-impeccable/</id>
+    <published>2026-09-28T00:17:31.000Z</published>
+    <updated>2026-09-30T06:00:41.000Z</updated>
+    <summary type="text">一套设计语言和 61 条检测规则，用来发现 AI 界面的模板感。</summary>
+  </entry>
+  <entry>
+    <title>obsidian-skills：Obsidian 作者的 Agent Skill 集</title>
+    <link href="https://qingning.co/posts/project-obsidian-skills/"/>
+    <id>https://qingning.co/posts/project-obsidian-skills/</id>
+    <published>2026-09-27T11:36:46.000Z</published>
+    <updated>2026-09-28T16:26:14.000Z</updated>
+    <summary type="text">Obsidian 作者的 Agent Skill 集，教 Agent 正确使用 Obsidian 格式。</summary>
+  </entry>
+</feed>

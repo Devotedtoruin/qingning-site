@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', 'WenQuanYi Zen Hei', sans-serif">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#cbd5e1" fill-opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="560" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="8" y="8" width="1184" height="544" rx="12" fill="url(#grid)"/>
+
+  <rect x="44" y="24" width="1112" height="72" rx="12" fill="#0f172a"/>
+  <rect x="64" y="42" width="6" height="36" rx="3" fill="#2dd4bf"/>
+  <text x="84" y="56" fill="#f8fafc" font-size="19" font-weight="700">HTTPS 请求全链路时序：DNS 权威解析 / TCP BBR 握手与 TLS 1.3 1-RTT 协商</text>
+  <text x="84" y="80" fill="#94a3b8" font-size="13">从客户端发起域名查询到建立加密连接返回首字节（TTFB），结合 acme.sh 实现 ECC 证书自动续期</text>
+
+  
+      <rect x="64" y="118" width="228" height="58" rx="10" fill="#0f172a"/>
+      <text x="178" y="143" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">CLIENT BROWSER</text>
+      <text x="178" y="164" text-anchor="middle" fill="#f8fafc" font-size="14.5" font-weight="700">访客浏览器</text>
+      <line x1="178" y1="176" x2="178" y2="462" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 4"/>
+    
+
+      <rect x="340" y="118" width="228" height="58" rx="10" fill="#0f172a"/>
+      <text x="454" y="143" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">DNS RESOLVER</text>
+      <text x="454" y="164" text-anchor="middle" fill="#f8fafc" font-size="14.5" font-weight="700">递归与权威 DNS</text>
+      <line x1="454" y1="176" x2="454" y2="462" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 4"/>
+    
+
+      <rect x="616" y="118" width="228" height="58" rx="10" fill="#0f172a"/>
+      <text x="730" y="143" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">LINUX KERNEL (BBR)</text>
+      <text x="730" y="164" text-anchor="middle" fill="#f8fafc" font-size="14.5" font-weight="700">服务器 TCP/IP 协议栈</text>
+      <line x1="730" y1="176" x2="730" y2="462" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 4"/>
+    
+
+      <rect x="892" y="118" width="228" height="58" rx="10" fill="#0f172a"/>
+      <text x="1006" y="143" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">NGINX + ACME.SH</text>
+      <text x="1006" y="164" text-anchor="middle" fill="#f8fafc" font-size="14.5" font-weight="700">TLS 1.3 网关与证书</text>
+      <line x1="1006" y1="176" x2="1006" y2="462" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 4"/>
+    
+  
+      <line x1="178" y1="208" x2="454" y2="208" stroke="#0d9488" stroke-width="2.2"/>
+      <polygon points="454,208 445,203 445,213" fill="#0d9488"/>
+      <rect x="151" y="186" width="330" height="20" rx="4" fill="#ffffff" stroke="#0d9488" stroke-width="1"/>
+      <text x="316" y="200" text-anchor="middle" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">1. 查询 A / AAAA 记录 (TTL 600s 缓存命中后耗时 ~0ms)</text>
+    
+
+      <line x1="454" y1="256" x2="178" y2="256" stroke="#0d9488" stroke-width="2.2"/>
+      <polygon points="178,256 187,251 187,261" fill="#0d9488"/>
+      <rect x="151" y="234" width="330" height="20" rx="4" fill="#ffffff" stroke="#0d9488" stroke-width="1"/>
+      <text x="316" y="248" text-anchor="middle" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">2. 返回云服务器公网 IP (CAA 记录锁定 letsencrypt.org)</text>
+    
+
+      <line x1="178" y1="304" x2="730" y2="304" stroke="#0284c7" stroke-width="2.2"/>
+      <polygon points="730,304 721,299 721,309" fill="#0284c7"/>
+      <rect x="289" y="282" width="330" height="20" rx="4" fill="#ffffff" stroke="#0284c7" stroke-width="1"/>
+      <text x="454" y="296" text-anchor="middle" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">3. TCP 三次握手: SYN -&gt; SYN+ACK -&gt; ACK (耗时 1 RTT)</text>
+    
+
+      <line x1="178" y1="352" x2="1006" y2="352" stroke="#4f46e5" stroke-width="2.2"/>
+      <polygon points="1006,352 997,347 997,357" fill="#4f46e5"/>
+      <rect x="427" y="330" width="330" height="20" rx="4" fill="#ffffff" stroke="#4f46e5" stroke-width="1"/>
+      <text x="592" y="344" text-anchor="middle" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">4. TLS 1.3 ClientHello (携带 ECDHE key_share 与 SNI)</text>
+    
+
+      <line x1="1006" y1="400" x2="178" y2="400" stroke="#4f46e5" stroke-width="2.2"/>
+      <polygon points="178,400 187,395 187,405" fill="#4f46e5"/>
+      <rect x="427" y="378" width="330" height="20" rx="4" fill="#ffffff" stroke="#4f46e5" stroke-width="1"/>
+      <text x="592" y="392" text-anchor="middle" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">5. ServerHello + ECDSA P-256 证书链 + Finished (仅 1 RTT)</text>
+    
+
+      <line x1="1006" y1="448" x2="178" y2="448" stroke="#059669" stroke-width="2.2"/>
+      <polygon points="178,448 187,443 187,453" fill="#059669"/>
+      <rect x="427" y="426" width="330" height="20" rx="4" fill="#ffffff" stroke="#059669" stroke-width="1"/>
+      <text x="592" y="440" text-anchor="middle" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">6. HTTP/2 多路复用并发返回 HTML/CSS/SVG (TCP BBR 拥塞控制)</text>
+    
+
+  <rect x="44" y="472" width="1112" height="62" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <circle cx="72" cy="503" r="6" fill="#0d9488"/>
+  <text x="90" y="497" fill="#0f172a" font-size="13" font-weight="600">全链路优化：启用 TCP BBR + fq 队列调度改善弱网重传，采用 TLS 1.3 与 OCSP Stapling 节省额外握手往返</text>
+  <text x="90" y="519" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Handshake: TCP (1 RTT) + TLS 1.3 (1 RTT) | Cert: ECDSA P-256</text>
+</svg>

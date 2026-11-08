@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" width="1200" height="580" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', 'WenQuanYi Zen Hei', sans-serif">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#cbd5e1" fill-opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="580" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="8" y="8" width="1184" height="564" rx="12" fill="url(#grid)"/>
+
+  <rect x="44" y="24" width="1112" height="72" rx="12" fill="#0f172a"/>
+  <rect x="64" y="42" width="6" height="36" rx="3" fill="#f59e0b"/>
+  <text x="84" y="56" fill="#f8fafc" font-size="19" font-weight="700">容器故障自愈 / JSON 日志轮转限额与安全发布回滚闭环</text>
+  <text x="84" y="80" fill="#94a3b8" font-size="13">在变更前记录容器运行基线，通过健康检查门禁与 trap ERR 自动回滚保障线上可用性</text>
+
+  
+      <g>
+        <rect x="44" y="118" width="352" height="154" rx="12" fill="#ffffff" stroke="#0d9488" stroke-width="1.5"/>
+        <rect x="44" y="118" width="352" height="36" rx="12" fill="#f0fdfa"/>
+        <text x="60" y="141" fill="#0d9488" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">STEP 01</text>
+        <text x="140" y="141" fill="#0f172a" font-size="14" font-weight="700">变更前采集运行基线快照</text>
+        <text x="60" y="180" fill="#334155" font-size="12.5">变更失败时若无基线记录，难以快速还原原镜像摘要与挂载参数</text>
+        <rect x="58" y="196" width="324" height="32" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+        <text x="68" y="217" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">docker inspect blog-nginx &gt; baseline.json</text>
+        <text x="60" y="252" fill="#0d9488" font-size="12" font-weight="600">✓ 备份当前镜像 SHA256 / 挂载卷与软链接目标</text>
+      </g>
+    
+
+      <g>
+        <rect x="424" y="118" width="352" height="154" rx="12" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+        <rect x="424" y="118" width="352" height="36" rx="12" fill="#f0f9ff"/>
+        <text x="440" y="141" fill="#0284c7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">STEP 02</text>
+        <text x="520" y="141" fill="#0f172a" font-size="14" font-weight="700">配置容器重启自愈策略</text>
+        <text x="440" y="180" fill="#334155" font-size="12.5">宿主机重启或进程意外退出后容器未能自动拉起恢复服务</text>
+        <rect x="438" y="196" width="324" height="32" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+        <text x="448" y="217" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">restart: unless-stopped + systemd enable</text>
+        <text x="440" y="252" fill="#0284c7" font-size="12" font-weight="600">✓ 宿主机开机与守护进程异常后自动恢复</text>
+      </g>
+    
+
+      <g>
+        <rect x="804" y="118" width="352" height="154" rx="12" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5"/>
+        <rect x="804" y="118" width="352" height="36" rx="12" fill="#eef2ff"/>
+        <text x="820" y="141" fill="#4f46e5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">STEP 03</text>
+        <text x="900" y="141" fill="#0f172a" font-size="14" font-weight="700">限制容器 JSON 日志体积</text>
+        <text x="820" y="180" fill="#334155" font-size="12.5">默认 json-file 日志无限追加，长期运行占满 /var/lib/docker</text>
+        <rect x="818" y="196" width="324" height="32" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+        <text x="828" y="217" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">max-size: &quot;10m&quot;, max-file: &quot;3&quot;</text>
+        <text x="820" y="252" fill="#4f46e5" font-size="12" font-weight="600">✓ 单容器日志严格封顶 30MB 自动滚动</text>
+      </g>
+    
+
+      <g>
+        <rect x="44" y="294" width="352" height="154" rx="12" fill="#ffffff" stroke="#059669" stroke-width="1.5"/>
+        <rect x="44" y="294" width="352" height="36" rx="12" fill="#ecfdf5"/>
+        <text x="60" y="317" fill="#059669" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">STEP 04</text>
+        <text x="140" y="317" fill="#0f172a" font-size="14" font-weight="700">宿主机 Nginx 日志切分重开</text>
+        <text x="60" y="356" fill="#334155" font-size="12.5">mv 切分日志后若未通知 Nginx，进程仍向旧文件句柄写入</text>
+        <rect x="58" y="372" width="324" height="32" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+        <text x="68" y="393" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">docker kill --signal=USR1 blog-nginx</text>
+        <text x="60" y="428" fill="#059669" font-size="12" font-weight="600">✓ 发送 SIGUSR1 平滑切换到新日志文件</text>
+      </g>
+    
+
+      <g>
+        <rect x="424" y="294" width="352" height="154" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+        <rect x="424" y="294" width="352" height="36" rx="12" fill="#f5f3ff"/>
+        <text x="440" y="317" fill="#7c3aed" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">STEP 05</text>
+        <text x="520" y="317" fill="#0f172a" font-size="14" font-weight="700">发布后本机 HTTP 探针核验</text>
+        <text x="440" y="356" fill="#334155" font-size="12.5">容器处于 Up 状态但配置错误导致返回 500 或 403</text>
+        <rect x="438" y="372" width="324" height="32" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+        <text x="448" y="393" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">curl -fsSI http://127.0.0.1/index.html</text>
+        <text x="440" y="428" fill="#7c3aed" font-size="12" font-weight="600">✓ 校验 200 OK 与 404 状态码均符合预期</text>
+      </g>
+    
+
+      <g>
+        <rect x="804" y="294" width="352" height="154" rx="12" fill="#ffffff" stroke="#e11d48" stroke-width="1.5"/>
+        <rect x="804" y="294" width="352" height="36" rx="12" fill="#fff1f2"/>
+        <text x="820" y="317" fill="#e11d48" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">STEP 06</text>
+        <text x="900" y="317" fill="#0f172a" font-size="14" font-weight="700">异常捕获与自动回滚机制</text>
+        <text x="820" y="356" fill="#334155" font-size="12.5">发布脚本中途报错退出，留下一半未完成的软链接或坏配置</text>
+        <rect x="818" y="372" width="324" height="32" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+        <text x="828" y="393" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">set -Eeuo pipefail + trap rollback ERR</text>
+        <text x="820" y="428" fill="#e11d48" font-size="12" font-weight="600">✓ 任一步骤失败立即切回上一可用版本</text>
+      </g>
+    
+
+  <rect x="44" y="484" width="1112" height="64" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <circle cx="72" cy="516" r="6" fill="#d97706"/>
+  <text x="90" y="510" fill="#0f172a" font-size="13" font-weight="600">运维准则：任何生产配置变更或版本发布均需具备「前有基线备份 / 中有探针核验 / 后有一键回滚」的完整闭环</text>
+  <text x="90" y="532" fill="#b45309" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Restart: unless-stopped | Log Cap: 10m × 3 | Shell: set -Eeuo pipefail</text>
+</svg>

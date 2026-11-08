@@ -1,0 +1,1577 @@
+<!DOCTYPE html><html lang="zh-CN" data-scheme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="收录偶然遇到的有趣事物。"><meta name="theme-color" content="#f4f6f9"><meta name="journal-build" content="20261027-audit1"><title>标签：Nginx | 青柠小站</title><link rel="canonical" href="https://qingning.co/tags/Nginx/"><meta property="og:url" content="https://qingning.co/tags/Nginx/"><meta property="og:title" content="标签：Nginx | 青柠小站"><meta property="og:description" content="收录偶然遇到的有趣事物。"><meta property="og:type" content="website"><meta property="og:site_name" content="青柠小站"><link rel="alternate" type="application/atom+xml" title="青柠小站" href="https://qingning.co/atom.xml"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="stylesheet" href="/fonts/noto-serif-sc-600.css"><script>
+      (() => {
+        const root = document.documentElement;
+        try {
+          const saved = localStorage.getItem('qingning.scheme');
+          const scheme = saved === 'dark' || saved === 'light'
+            ? saved
+            : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+          root.setAttribute('data-scheme', scheme);
+        } catch (_) {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/BaseLayout.Uqy6JX2X.css"></head><body data-layout="tag"><div class="read-progress" data-read-progress aria-hidden="true"></div><a class="skip-link" href="#main">跳到主要内容</a><header class="site-header" data-site-header><div class="header-inner"><a class="brand" href="/"><span class="brand-mark" aria-hidden="true"><img src="/favicon.svg" width="28" height="28" alt=""></span><span class="brand-copy"><strong>青柠小站</strong></span></a><nav class="desktop-nav" aria-label="主导航"><a href="/articles/">文章</a><a href="/projects/">项目库</a><a href="/categories/">分类</a><a href="/tags/" class="is-active" aria-current="page">标签</a><a href="/graph/">知识图谱</a><a href="/archives/">归档</a></nav><div class="header-actions"><button class="icon-button" type="button" data-search-open aria-label="搜索文章" title="搜索文章 (⌘K)"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M16.5 16.5L21 21"></path></svg><kbd class="search-kbd" aria-hidden="true">⌘K</kbd></button><button class="icon-button" type="button" data-theme-toggle aria-label="切换明暗主题" title="切换明暗主题"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg></button><button class="icon-button menu-button" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="打开导航菜单"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button></div></div><nav class="mobile-nav" id="mobile-nav" data-mobile-nav aria-label="移动导航" hidden><a href="/articles/">文章</a><a href="/projects/">项目库</a><a href="/categories/">分类</a><a href="/tags/" class="is-active" aria-current="page">标签</a><a href="/graph/">知识图谱</a><a href="/archives/">归档</a></nav></header><main id="main"><div class="shell page-main page-shell"><header class="page-heading"><h1>#Nginx</h1><p>共有 6 篇文章包含该标签。</p></header><div class="post-feed-list"><article class="post-card" data-home-post="posts/10-production-troubleshooting-checklist/" data-post-categories="Linux 与系统安全"><div class="post-summary"><p class="post-meta"><time datetime="2026-10-03">2026.10.03</time><span aria-hidden="true">·</span><a href="/categories/Linux%20%E4%B8%8E%E7%B3%BB%E7%BB%9F%E5%AE%89%E5%85%A8/">Linux 与系统安全</a><span aria-hidden="true">·</span><span class="post-reading">约 8 分钟</span></p><h2><a href="/posts/10-production-troubleshooting-checklist/">Web 服务故障排查清单：从 DNS、TCP、TLS 到容器与磁盘的六层诊断流程</a></h2><p class="post-excerpt">当站点出现无法访问、证书报错或 403/502 异常时，按 DNS、TCP 连通性、宿主机监听、Nginx 网关、Docker 容器与内核资源的顺序逐层定位根因。</p><div class="post-card-footer"><div class="post-card-tags"><a href="/tags/Linux/">#Linux</a><a href="/tags/Docker/">#Docker</a><a href="/tags/Nginx/">#Nginx</a><a href="/tags/%E9%83%A8%E7%BD%B2/">#部署</a></div></div></div><a class="post-cover" href="/posts/10-production-troubleshooting-checklist/" aria-hidden="true" tabindex="-1"><img src="/images/covers/cover-10-debug.webp" alt="" width="640" height="400" loading="lazy" decoding="async"></a></article><article class="post-card" data-home-post="posts/09-container-recovery-log-rotation-shell/" data-post-categories="Linux 与系统安全"><div class="post-summary"><p class="post-meta"><time datetime="2026-10-01">2026.10.01</time><span aria-hidden="true">·</span><a href="/categories/Linux%20%E4%B8%8E%E7%B3%BB%E7%BB%9F%E5%AE%89%E5%85%A8/">Linux 与系统安全</a><span aria-hidden="true">·</span><span class="post-reading">约 7 分钟</span></p><h2><a href="/posts/09-container-recovery-log-rotation-shell/">Linux 容器无人值守运维：故障自愈、Logrotate 日志轮转与原子发布脚本</a></h2><p class="post-excerpt">配置 Docker 容器开机自启与健康检查，使用宿主机 logrotate 配合 USR1 信号按日切分 Nginx 日志，并编写支持秒级回滚的 Bash 发布脚本。</p><div class="post-card-footer"><div class="post-card-tags"><a href="/tags/Docker/">#Docker</a><a href="/tags/Nginx/">#Nginx</a><a href="/tags/Linux/">#Linux</a><a href="/tags/%E9%83%A8%E7%BD%B2/">#部署</a></div></div></div><a class="post-cover" href="/posts/09-container-recovery-log-rotation-shell/" aria-hidden="true" tabindex="-1"><img src="/images/covers/cover-09-ops.webp" alt="" width="640" height="400" loading="lazy" decoding="async"></a></article><article class="post-card" data-home-post="posts/08-docker-nginx-container-hosting/" data-post-categories="网络与容器架构"><div class="post-summary"><p class="post-meta"><time datetime="2026-09-29">2026.09.29</time><span aria-hidden="true">·</span><a href="/categories/%E7%BD%91%E7%BB%9C%E4%B8%8E%E5%AE%B9%E5%99%A8%E6%9E%B6%E6%9E%84/">网络与容器架构</a><span aria-hidden="true">·</span><span class="post-reading">约 7 分钟</span></p><h2><a href="/posts/08-docker-nginx-container-hosting/">使用 Docker Compose 与 Nginx 部署静态站点：HTTPS 卸载、缓存与安全响应头</a></h2><p class="post-excerpt">编写生产级 compose.yaml 与 Nginx 配置文件，以只读卷挂载静态产物与 ECC 证书，配置分级缓存、真实 404 状态码与安全响应头。</p><div class="post-card-footer"><div class="post-card-tags"><a href="/tags/Docker/">#Docker</a><a href="/tags/Nginx/">#Nginx</a><a href="/tags/%E9%83%A8%E7%BD%B2/">#部署</a><a href="/tags/%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%AE%89%E5%85%A8/">#服务器安全</a></div></div></div><a class="post-cover" href="/posts/08-docker-nginx-container-hosting/" aria-hidden="true" tabindex="-1"><img src="/images/covers/cover-08-hosting.webp" alt="" width="640" height="400" loading="lazy" decoding="async"></a></article><article class="post-card" data-home-post="posts/14-nginx-web-server-reverse-proxy-tls/" data-post-categories="网络与容器架构"><div class="post-summary"><p class="post-meta"><time datetime="2026-09-27">2026.09.27</time><span aria-hidden="true">·</span><a href="/categories/%E7%BD%91%E7%BB%9C%E4%B8%8E%E5%AE%B9%E5%99%A8%E6%9E%B6%E6%9E%84/">网络与容器架构</a><span aria-hidden="true">·</span><span class="post-reading">约 7 分钟</span></p><h2><a href="/posts/14-nginx-web-server-reverse-proxy-tls/">Nginx 核心配置指南：进程模型、Location 匹配优先级、反向代理与分级缓存</a></h2><p class="post-excerpt">详解 Nginx Master-Worker 异步事件模型、Location 四级匹配次序、静态资源强缓存与 HTML 协商缓存划分，以及反向代理头部透传。</p><div class="post-card-footer"><div class="post-card-tags"><a href="/tags/Nginx/">#Nginx</a><a href="/tags/Linux/">#Linux</a><a href="/tags/%E9%83%A8%E7%BD%B2/">#部署</a><a href="/tags/%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%AE%89%E5%85%A8/">#服务器安全</a></div></div></div><a class="post-cover" href="/posts/14-nginx-web-server-reverse-proxy-tls/" aria-hidden="true" tabindex="-1"><img src="/images/covers/cover-14-nginx.webp" alt="" width="640" height="400" loading="lazy" decoding="async"></a></article><article class="post-card" data-home-post="posts/12-network-dns-tcp-tls-fundamentals/" data-post-categories="网络与容器架构"><div class="post-summary"><p class="post-meta"><time datetime="2026-09-08">2026.09.08</time><span aria-hidden="true">·</span><a href="/categories/%E7%BD%91%E7%BB%9C%E4%B8%8E%E5%AE%B9%E5%99%A8%E6%9E%B6%E6%9E%84/">网络与容器架构</a><span aria-hidden="true">·</span><span class="post-reading">约 9 分钟</span></p><h2><a href="/posts/12-network-dns-tcp-tls-fundamentals/">Web 网络与 HTTPS 部署笔记：DNS 解析、TCP BBR 调优与 TLS 1.3 证书自动续期</a></h2><p class="post-excerpt">从浏览器输入域名到建立安全连接，梳理 DNS A/AAAA/CAA 记录配置、Linux 内核 TCP BBR 拥塞控制开启方法，以及 acme.sh 自动签发 ECC 证书。</p><div class="post-card-footer"><div class="post-card-tags"><a href="/tags/Linux/">#Linux</a><a href="/tags/%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%AE%89%E5%85%A8/">#服务器安全</a><a href="/tags/Nginx/">#Nginx</a><a href="/tags/%E9%83%A8%E7%BD%B2/">#部署</a></div></div></div><a class="post-cover" href="/posts/12-network-dns-tcp-tls-fundamentals/" aria-hidden="true" tabindex="-1"><img src="/images/covers/cover-12-network.webp" alt="" width="640" height="400" loading="lazy" decoding="async"></a></article><article class="post-card" data-home-post="posts/01-blog-planning-architecture/" data-post-categories="网络与容器架构"><div class="post-summary"><p class="post-meta"><time datetime="2026-09-01">2026.09.01</time><span aria-hidden="true">·</span><a href="/categories/%E7%BD%91%E7%BB%9C%E4%B8%8E%E5%AE%B9%E5%99%A8%E6%9E%B6%E6%9E%84/">网络与容器架构</a><span aria-hidden="true">·</span><span class="post-reading">约 9 分钟</span></p><h2><a href="/posts/01-blog-planning-architecture/">个人技术博客架构选型：静态预编译、服务器规格与目录规划</a></h2><p class="post-excerpt">对比动态 CMS、托管平台与静态站点生成器（SSG）的资源开销与维护成本，梳理 1C1G 云主机目录布局、固定链接格式与 YAML 元数据规范。</p><div class="post-card-footer"><div class="post-card-tags"><a href="/tags/%E9%83%A8%E7%BD%B2/">#部署</a><a href="/tags/Linux/">#Linux</a><a href="/tags/Docker/">#Docker</a><a href="/tags/Nginx/">#Nginx</a></div></div></div><a class="post-cover" href="/posts/01-blog-planning-architecture/" aria-hidden="true" tabindex="-1"><img src="/images/covers/cover-01-planning.webp" alt="" width="640" height="400" loading="lazy" decoding="async"></a></article></div></div></main><button class="to-top" type="button" data-to-top aria-label="回到顶部" title="回到顶部"><svg class="to-top-ring" viewBox="0 0 48 48" aria-hidden="true"><circle class="to-top-ring-track" cx="24" cy="24" r="20"></circle><circle class="to-top-ring-bar" cx="24" cy="24" r="20" data-to-top-ring></circle></svg><svg class="to-top-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"></path></svg></button><footer class="site-footer"><div class="shell footer-inner"><div class="footer-brand"><a href="/"><strong>青柠小站</strong></a><p>Linux、Docker、网络基建与开源项目实测笔记。</p></div><nav class="footer-links" aria-label="页脚导航"><a href="/articles/">文章</a><a href="/projects/">项目库</a><a href="/categories/">分类</a><a href="/tags/">标签</a><a href="/graph/">知识图谱</a><a href="/archives/">归档</a><a href="/subscribe/">订阅</a><a href="/atom.xml" target="_blank" rel="noopener">RSS</a><a href="/credits/">致谢</a></nav><p class="footer-meta">© 2026 青柠小站</p></div></footer><div class="search-dialog" data-search-dialog role="dialog" aria-modal="true" aria-labelledby="search-title" hidden><div class="search-panel"><div class="search-head"><h2 id="search-title">搜索文章</h2><button class="icon-button" type="button" data-search-close aria-label="关闭搜索"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div><label class="visually-hidden" for="site-search-input">搜索关键词</label><input id="site-search-input" class="search-input" type="search" placeholder="输入文章标题、标签或正文关键词…" autocomplete="off" data-search-input><div class="search-meta"><span data-search-meta role="status" aria-live="polite">输入关键词开始搜索</span><span>ESC 关闭</span></div><div class="search-results" data-search-results></div></div></div><!-- Lightweight Image Zoom Lightbox for Article Diagrams & Screenshots --><div class="image-lightbox" data-image-lightbox role="dialog" aria-modal="true" aria-label="图片放大预览" hidden><button type="button" class="image-lightbox-close" data-lightbox-close aria-label="关闭预览">×</button><figure class="image-lightbox-stage"><img data-lightbox-img src="" alt=""><figcaption data-lightbox-caption></figcaption></figure></div><script>
+      (() => {
+        if (window.__blogRuntimeInstalled) return;
+        window.__blogRuntimeInstalled = true;
+
+        let searchCache = null;
+
+        const updateScrollUI = () => {
+          const doc = document.documentElement;
+          const max = doc.scrollHeight - doc.clientHeight;
+          const ratio = max > 0 ? Math.min(1, Math.max(0, doc.scrollTop / max)) : 0;
+
+          const progress = document.querySelector('[data-read-progress]');
+          const toTop = document.querySelector('[data-to-top]');
+          const ringBar = document.querySelector('[data-to-top-ring]');
+
+          if (progress) progress.style.transform = `scaleX(${ratio.toFixed(4)})`;
+          if (toTop) toTop.classList.toggle('is-visible', doc.scrollTop > 240);
+          if (ringBar) {
+            const c = 125.66;
+            ringBar.style.strokeDashoffset = String((c * (1 - ratio)).toFixed(2));
+          }
+        };
+
+        window.addEventListener('scroll', updateScrollUI, { passive: true });
+
+        /* ---------- Knowledge Graph Engine (60fps Spring Physics, Curved Bézier & Flow Particles) ---------- */
+        const mountGraphs = () => {
+          document.querySelectorAll('[data-kg-root], [data-kg-widget]').forEach((root) => {
+            if (root.__kgMounted) return;
+            root.__kgMounted = true;
+
+            const mode = root.getAttribute('data-kg-mode') || 'full';
+            const canvas = root.querySelector('[data-kg-canvas]');
+            const payloadEl = root.querySelector('[data-kg-payload]');
+            if (!canvas || !payloadEl) return;
+
+            let raw;
+            try {
+              raw = JSON.parse(payloadEl.textContent || '{}');
+            } catch (_) {
+              return;
+            }
+            if (!raw.nodes || !raw.edges) return;
+
+            const ctx = canvas.getContext('2d');
+            if (!ctx) return;
+
+            const bodyEl = root.querySelector('[data-kg-body]');
+            const toggleRightBtn = root.querySelector('[data-kg-toggle-right]');
+            const toggleMotionBtn = root.querySelector('[data-kg-toggle-motion]');
+            const clearSelectBtn = root.querySelector('[data-kg-clear-select]');
+            const centerSelect = root.querySelector('[data-kg-center-select], [data-kg-center]');
+            const searchInput = root.querySelector('[data-kg-search]');
+            const typeBtns = Array.from(root.querySelectorAll('[data-kg-type]'));
+            const hopInput = root.querySelector('[data-kg-hop]');
+            const hopLabel = root.querySelector('[data-kg-hop-label]');
+            const relayoutBtn = root.querySelector('[data-kg-relayout]');
+            const fitBtns = Array.from(root.querySelectorAll('[data-kg-fit]'));
+            const zoomInBtn = root.querySelector('[data-kg-zoom-in]');
+            const zoomOutBtn = root.querySelector('[data-kg-zoom-out]');
+            const zoomResetBtn = root.querySelector('[data-kg-zoom-reset]');
+            const miniHint = root.querySelector('[data-kg-mini-hint]');
+
+            const badgeEl = root.querySelector('[data-kg-card-badge], [data-kg-insp-badge]');
+            const titleEl = root.querySelector('[data-kg-card-title], [data-kg-insp-title]');
+            const metaEl = root.querySelector('[data-kg-card-meta], [data-kg-insp-meta]');
+            const descEl = root.querySelector('[data-kg-card-desc], [data-kg-insp-desc]');
+            const linkEl = root.querySelector('[data-kg-card-link], [data-kg-insp-link]');
+            const relCountEl = root.querySelector('[data-kg-rel-count]');
+            const relListEl = root.querySelector('[data-kg-rel-list]');
+
+            const visibleKinds = new Set(['category', 'post', 'project', 'tag']);
+            let hopLimit = 3;
+            let searchQuery = '';
+            const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            let motionEnabled = !prefersReducedMotion;
+
+            const nodes = raw.nodes.map((n, idx) => ({
+              ...n,
+              kind: n.kind || n.type || 'post',
+              x: 0,
+              y: 0,
+              baseX: 0,
+              baseY: 0,
+              vx: 0,
+              vy: 0,
+              rRender: n.radius || 7,
+              haloRender: 0,
+              phaseX: (idx * 1.37) % (Math.PI * 2),
+              phaseY: (idx * 2.19) % (Math.PI * 2),
+              freq: 0.0011 + (idx % 7) * 0.00014
+            }));
+            const nodeMap = new Map(nodes.map((n) => [n.id, n]));
+            const edges = raw.edges
+              .map((e, idx) => ({
+                source: nodeMap.get(e.source),
+                target: nodeMap.get(e.target),
+                kind: e.kind,
+                curveSign: (idx % 2 === 0 ? 1 : -1) * (0.09 + (idx % 5) * 0.015),
+                phase: (idx * 0.19) % 1
+              }))
+              .filter((e) => e.source && e.target);
+
+            // Identify each project's primary specific tag so projects form organic sub-constellations around topic tags
+            const projectPrimaryTagMap = new Map();
+            edges.forEach((e) => {
+              if (e.kind !== 'tag') return;
+              const proj = e.source.kind === 'project' ? e.source : e.target.kind === 'project' ? e.target : null;
+              const tag = e.source.kind === 'tag' ? e.source : e.target.kind === 'tag' ? e.target : null;
+              if (proj && tag) {
+                const current = projectPrimaryTagMap.get(proj.id);
+                if (!current || current.label === '#开源项目') {
+                  projectPrimaryTagMap.set(proj.id, tag);
+                }
+              }
+            });
+
+            // Identify each engineering post's primary same-cluster tag
+            const leftCategoryNames = new Set(['Linux 与系统安全', '网络与容器架构', '前端与建站工程']);
+            const infraTagToCatMap = {
+              '#Linux': 'Linux 与系统安全',
+              '#SSH': 'Linux 与系统安全',
+              '#服务器安全': 'Linux 与系统安全',
+              '#Docker': '网络与容器架构',
+              '#Nginx': '网络与容器架构',
+              '#部署': '网络与容器架构',
+              '#CSS': '前端与建站工程',
+              '#JavaScript': '前端与建站工程',
+              '#响应式布局': '前端与建站工程',
+              '#可访问性': '前端与建站工程'
+            };
+            const projTagToCatMap = {
+              '#AI': 'AI 与 Agent 工具',
+              '#Agent': 'AI 与 Agent 工具',
+              '#效率工具': '开发与创作工具',
+              '#视频': '开发与创作工具',
+              '#开源项目': '自托管与安全工具',
+              '#安全': '自托管与安全工具'
+            };
+
+            const postPrimaryTagMap = new Map();
+            edges.forEach((e) => {
+              if (e.kind !== 'tag') return;
+              const post = e.source.kind === 'post' ? e.source : e.target.kind === 'post' ? e.target : null;
+              const tag = e.source.kind === 'tag' ? e.source : e.target.kind === 'tag' ? e.target : null;
+              if (post && tag && infraTagToCatMap[tag.label] === post.group) {
+                if (!postPrimaryTagMap.has(post.id)) {
+                  postPrimaryTagMap.set(post.id, tag);
+                }
+              }
+            });
+
+            // Mark primary cluster edges so both left and right hemispheres render clean radial star-cluster spokes
+            edges.forEach((e) => {
+              if (e.kind === 'category') {
+                const isLeftCat = leftCategoryNames.has(e.source.label) || leftCategoryNames.has(e.target.label);
+                if (isLeftCat) {
+                  e.isLeftStarSpoke = true;
+                }
+              } else if (e.kind === 'tag') {
+                const proj = e.source.kind === 'project' ? e.source : e.target.kind === 'project' ? e.target : null;
+                const post = e.source.kind === 'post' ? e.source : e.target.kind === 'post' ? e.target : null;
+                const tag = e.source.kind === 'tag' ? e.source : e.target.kind === 'tag' ? e.target : null;
+                if (proj && tag && projectPrimaryTagMap.get(proj.id)?.id === tag.id) {
+                  e.isPrimaryClusterEdge = true;
+                } else if (post && tag && postPrimaryTagMap.get(post.id)?.id === tag.id) {
+                  e.isPrimaryClusterEdge = true;
+                }
+              }
+            });
+
+            // Add gentle hub-bridge curves between the 6 Category Hubs and their corresponding Tag Sub-Hubs
+            nodes.filter((n) => n.kind === 'tag').forEach((tNode, idx) => {
+              const targetCatName = infraTagToCatMap[tNode.label] || projTagToCatMap[tNode.label];
+              const catNode = nodes.find((c) => c.kind === 'category' && c.label === targetCatName);
+              if (catNode) {
+                edges.push({
+                  source: catNode,
+                  target: tNode,
+                  kind: 'hub-bridge',
+                   isLeftBridge: leftCategoryNames.has(targetCatName),
+                  curveSign: (idx % 2 === 0 ? 1 : -1) * 0.11,
+                  phase: (idx * 0.23) % 1
+                });
+              }
+            });
+
+            const computeEquilibriumLayout = (seedOffset = 0) => {
+              const goldenAngle = Math.PI * (3 - Math.sqrt(5));
+
+              // Symmetric 6-Category Constellation Hub Coordinates (3 Left Engineering Hubs in wide 2D triangle, 3 Right Project Hubs)
+              const categoryHubCoords = {
+                'Linux 与系统安全': { x: -235, y: -225 },
+                '网络与容器架构': { x: -465, y: -10 },
+                '前端与建站工程': { x: -245, y: 235 },
+                'AI 与 Agent 工具': { x: 215, y: -205 },
+                '开发与创作工具': { x: 310, y: 25 },
+                '自托管与安全工具': { x: 195, y: 245 }
+              };
+
+              // Position Tag Sub-Hubs cleanly around their respective Left or Right Hemisphere Category Hubs
+              const tagSubHubCoords = new Map();
+              const leftTagBuckets = new Map();
+              const rightTagNodes = [];
+
+              nodes.filter((n) => n.kind === 'tag').forEach((tNode) => {
+                const leftCat = infraTagToCatMap[tNode.label];
+                if (leftCat) {
+                  if (!leftTagBuckets.has(leftCat)) leftTagBuckets.set(leftCat, []);
+                  leftTagBuckets.get(leftCat).push(tNode);
+                } else {
+                  rightTagNodes.push(tNode);
+                }
+              });
+
+              leftTagBuckets.forEach((tagList, catName) => {
+                const hub = categoryHubCoords[catName] || { x: -350, y: 0 };
+                const baseAngle = catName === 'Linux 与系统安全' ? -Math.PI * 0.65
+                  : catName === '网络与容器架构' ? Math.PI
+                  : Math.PI * 0.65;
+                tagList.forEach((tNode, idx) => {
+                  const spread = (idx - (tagList.length - 1) / 2) * 0.72;
+                  const angle = baseAngle + spread + seedOffset * 0.18;
+                  const dist = 126 + (idx % 2) * 18;
+                  tagSubHubCoords.set(tNode.id, {
+                    x: hub.x + Math.cos(angle) * dist * 1.04,
+                    y: hub.y + Math.sin(angle) * dist * 0.96
+                  });
+                });
+              });
+
+              const rightSubClusterSlots = [
+                { x: 105, y: -265 },
+                { x: 365, y: -235 },
+                { x: 485, y: -15 },
+                { x: 385, y: 225 },
+                { x: 115, y: 255 },
+                { x: 195, y: -5 }
+              ];
+              rightTagNodes.forEach((tNode, i) => {
+                const slot = rightSubClusterSlots[i % rightSubClusterSlots.length];
+                const ring = Math.floor(i / rightSubClusterSlots.length);
+                tagSubHubCoords.set(tNode.id, {
+                  x: slot.x + Math.cos(i * 1.9 + seedOffset) * (ring * 52),
+                  y: slot.y + Math.sin(i * 1.9 + seedOffset) * (ring * 52)
+                });
+              });
+
+              // Group Left Engineering Posts by their Category Hub so each forms a clean radial star cluster
+              const leftCatPostBuckets = new Map();
+              nodes.filter((n) => n.kind === 'post').forEach((p) => {
+                const catName = p.group || '网络与容器架构';
+                if (!leftCatPostBuckets.has(catName)) leftCatPostBuckets.set(catName, []);
+                leftCatPostBuckets.get(catName).push(p.id);
+              });
+
+              // Group Right Projects by their Primary Topic Tag so each tag gets an even satellite ring
+              const tagProjectBuckets = new Map();
+              const projNodes = nodes.filter((n) => n.kind === 'project');
+              const projIdxMap = new Map(projNodes.map((n, i) => [n.id, i]));
+              projNodes.forEach((p) => {
+                const pTag = projectPrimaryTagMap.get(p.id);
+                const key = pTag ? pTag.id : 'default';
+                if (!tagProjectBuckets.has(key)) tagProjectBuckets.set(key, []);
+                tagProjectBuckets.get(key).push(p.id);
+              });
+
+              nodes.forEach((n) => {
+                if (n.kind === 'category') {
+                  const pos = categoryHubCoords[n.label] || { x: 0, y: 0 };
+                  n.anchorX = pos.x;
+                  n.anchorY = pos.y;
+                } else if (n.kind === 'tag') {
+                  const pos = tagSubHubCoords.get(n.id) || { x: 0, y: 0 };
+                  n.anchorX = pos.x;
+                  n.anchorY = pos.y;
+                } else if (n.kind === 'post') {
+                  const catName = n.group || '网络与容器架构';
+                  const hub = categoryHubCoords[catName] || { x: -410, y: 0 };
+                  const bucket = leftCatPostBuckets.get(catName) || [n.id];
+                  const localIdx = Math.max(0, bucket.indexOf(n.id));
+                  const total = Math.max(1, bucket.length);
+                  const angle = (localIdx / total) * Math.PI * 2 - Math.PI * 0.35 + seedOffset * 0.25;
+                  const radius = 112 + (localIdx % 2) * 26;
+                  n.anchorX = hub.x + Math.cos(angle) * radius * 1.08;
+                  n.anchorY = hub.y + Math.sin(angle) * radius * 0.94;
+                } else if (n.kind === 'project') {
+                  const pTag = projectPrimaryTagMap.get(n.id);
+                  const key = pTag ? pTag.id : 'default';
+                  const bucket = tagProjectBuckets.get(key) || [n.id];
+                  const localIdx = Math.max(0, bucket.indexOf(n.id));
+                  const center = (pTag && tagSubHubCoords.get(pTag.id)) || categoryHubCoords[n.group] || { x: 245, y: 0 };
+                  const localRadius = 64 + Math.floor(localIdx / 6) * 54 + (localIdx % 2) * 18;
+                  const angle = localIdx * goldenAngle + seedOffset + (projIdxMap.get(n.id) || 0) * 0.12;
+                  n.anchorX = center.x + Math.cos(angle) * localRadius * 1.08;
+                  n.anchorY = center.y + Math.sin(angle) * localRadius * 0.96;
+                }
+                n.x = n.anchorX;
+                n.y = n.anchorY;
+                n.vx = 0;
+                n.vy = 0;
+              });
+
+              // Force-directed relaxation preserving symmetric Left & Right star clusters
+              for (let step = 0; step < 140; step++) {
+                const k = 1 - step / 150;
+                for (let i = 0; i < nodes.length; i++) {
+                  const a = nodes[i];
+                  const anchorStrength = a.kind === 'category' ? 0.24 : a.kind === 'tag' ? 0.12 : a.kind === 'post' ? 0.085 : 0.065;
+                  a.vx += (a.anchorX - a.x) * anchorStrength;
+                  a.vy += (a.anchorY - a.y) * anchorStrength;
+
+                  for (let j = i + 1; j < nodes.length; j++) {
+                    const b = nodes[j];
+                    const dx = b.x - a.x || 0.05;
+                    const dy = b.y - a.y || 0.05;
+                    const d2 = dx * dx + dy * dy;
+                    if (d2 > 180000) continue;
+                    const d = Math.sqrt(d2) || 1;
+                    const minGap = a.radius + b.radius + (a.kind === 'post' && b.kind === 'post' ? 64 : 52);
+                    const rep = d < minGap ? (minGap - d) * 0.56 : 920 / d2;
+                    const fx = (dx / d) * rep;
+                    const fy = (dy / d) * rep;
+                    if (a.kind !== 'category') { a.vx -= fx; a.vy -= fy; }
+                    if (b.kind !== 'category') { b.vx += fx; b.vy += fy; }
+                  }
+                }
+
+                for (let i = 0; i < edges.length; i++) {
+                  const e = edges[i];
+                  const isRightCategorySpoke = e.kind === 'category' && !e.isLeftStarSpoke;
+                  if (isRightCategorySpoke) continue;
+                  if (e.kind === 'tag' && !e.isPrimaryClusterEdge) continue;
+                  const s = e.source;
+                  const t = e.target;
+                  const dx = t.x - s.x;
+                  const dy = t.y - s.y;
+                  const d = Math.sqrt(dx * dx + dy * dy) || 1;
+                  const targetLen = e.isLeftStarSpoke ? 115 : e.kind === 'hub-bridge' ? 165 : e.isPrimaryClusterEdge ? 85 : 145;
+                  const springK = e.isLeftStarSpoke ? 0.018 : e.isPrimaryClusterEdge ? 0.014 : 0.008;
+                  const f = (d - targetLen) * springK;
+                  const fx = (dx / d) * f;
+                  const fy = (dy / d) * f;
+                  if (s.kind !== 'category') { s.vx += fx; s.vy += fy; }
+                  if (t.kind !== 'category') { t.vx -= fx; t.vy -= fy; }
+                }
+
+                for (let i = 0; i < nodes.length; i++) {
+                  const n = nodes[i];
+                  n.x += Math.max(-12, Math.min(12, n.vx * k));
+                  n.y += Math.max(-12, Math.min(12, n.vy * k));
+                  n.vx *= 0.55;
+                  n.vy *= 0.55;
+                }
+              }
+
+              nodes.forEach((n) => {
+                n.baseX = n.x;
+                n.baseY = n.y;
+                n.vx = 0;
+                n.vy = 0;
+              });
+            };
+
+            computeEquilibriumLayout(0);
+
+            let width = 800;
+            let height = 500;
+            let camX = 400;
+            let camY = 250;
+            let scale = mode === 'mini' ? 0.34 : 0.76;
+            let targetCamX = camX;
+            let targetCamY = camY;
+            let targetScale = scale;
+
+            let hoveredNode = null;
+            let selectedNode = null;
+            const defaultInspectorNode = nodes.find((n) => n.slug === '01-blog-planning-architecture' || n.id === 'post:01-blog-planning-architecture')
+              || nodes.find((n) => n.kind === 'category')
+              || nodes[0]
+              || null;
+            let dragNode = null;
+            let isPanning = false;
+            let pointerDownPos = { x: 0, y: 0 };
+            let panStart = { x: 0, y: 0 };
+            let didDrag = false;
+            let lastClickTime = 0;
+            let lastClickedNode = null;
+            let simAlpha = 0.25;
+            let isInViewport = true;
+
+            const getHopSet = (centerNode, maxHops) => {
+              if (!centerNode || maxHops >= 3) return null;
+              const visited = new Set([centerNode.id]);
+              let frontier = new Set([centerNode.id]);
+              for (let h = 0; h < maxHops; h++) {
+                const next = new Set();
+                edges.forEach((e) => {
+                  if (frontier.has(e.source.id) && !visited.has(e.target.id)) {
+                    visited.add(e.target.id);
+                    next.add(e.target.id);
+                  } else if (frontier.has(e.target.id) && !visited.has(e.source.id)) {
+                    visited.add(e.source.id);
+                    next.add(e.source.id);
+                  }
+                });
+                frontier = next;
+              }
+              return visited;
+            };
+
+            const isNodeVisible = (n, hopSet) => {
+              if (!visibleKinds.has(n.kind)) return false;
+              if (hopSet && !hopSet.has(n.id)) return false;
+              if (searchQuery) {
+                const hay = `${n.label} ${n.group || ''} ${n.excerpt || ''}`.toLowerCase();
+                if (!hay.includes(searchQuery)) return false;
+              }
+              return true;
+            };
+
+            const fitCamera = (instant = false) => {
+              const hopSet = getHopSet(selectedNode || defaultInspectorNode, hopLimit);
+              const vis = nodes.filter((n) => isNodeVisible(n, hopSet));
+              if (!vis.length) {
+                targetCamX = width / 2;
+                targetCamY = height / 2;
+                targetScale = mode === 'mini' ? 0.34 : 0.76;
+                if (instant) { camX = targetCamX; camY = targetCamY; scale = targetScale; }
+                return;
+              }
+              let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+              vis.forEach((n) => {
+                if (n.baseX - n.radius < minX) minX = n.baseX - n.radius;
+                if (n.baseX + n.radius > maxX) maxX = n.baseX + n.radius;
+                if (n.baseY - n.radius < minY) minY = n.baseY - n.radius;
+                if (n.baseY + n.radius > maxY) maxY = n.baseY + n.radius;
+              });
+              const pad = mode === 'mini' ? 70 : 115;
+              const spanX = Math.max(220, maxX - minX + pad * 2);
+              const spanY = Math.max(200, maxY - minY + pad * 2);
+              const fitScale = Math.min(width / spanX, height / spanY) * (mode === 'mini' ? 0.94 : 0.92);
+              targetScale = Math.max(0.22, Math.min(mode === 'mini' ? 0.62 : 1.35, fitScale));
+              const cx = (minX + maxX) / 2;
+              const cy = (minY + maxY) / 2;
+              targetCamX = width / 2 - cx * targetScale;
+              targetCamY = height / 2 - cy * targetScale;
+              if (instant) {
+                camX = targetCamX;
+                camY = targetCamY;
+                scale = targetScale;
+              }
+            };
+
+            const updateInspector = (node) => {
+              const target = node || defaultInspectorNode;
+              if (!target || mode === 'mini') return;
+              const kindNames = {
+                category: '专栏分类枢纽',
+                post: '技术专栏文章',
+                project: '开源项目评测',
+                tag: '技术交叉标签'
+              };
+              if (badgeEl) badgeEl.textContent = kindNames[target.kind] || '节点';
+              if (titleEl) titleEl.textContent = target.label;
+              if (metaEl) {
+                metaEl.textContent = (target.kind === 'post' || target.kind === 'project')
+                  ? `${target.date || ''} · ${target.group || '未分类'} · 约 ${target.readMinutes || 4} 分钟`
+                  : `关联 ${target.count || 0} 篇公开技术文章与开源项目实测`;
+              }
+              if (descEl) descEl.textContent = target.excerpt || '';
+              if (linkEl) {
+                linkEl.href = target.url || '/articles/';
+                linkEl.textContent = (target.kind === 'post' || target.kind === 'project') ? '阅读完整文章 →' : '浏览该专题全部内容 →';
+              }
+
+              if (relListEl && relCountEl) {
+                const related = [];
+                edges.forEach((e) => {
+                  if (e.kind === 'hub-bridge') return;
+                  if (e.source.id === target.id) {
+                    related.push({
+                      other: e.target,
+                      rel: e.kind === 'category' ? '归属专栏' : '关联标签'
+                    });
+                  } else if (e.target.id === target.id) {
+                    related.push({
+                      other: e.source,
+                      rel: e.kind === 'category' ? '收录文章' : '关联文章'
+                    });
+                  }
+                });
+                relCountEl.textContent = `直接关联节点 (${related.length})`;
+                relListEl.innerHTML = '';
+                related.slice(0, 32).forEach((item) => {
+                  const li = document.createElement('li');
+                  const btn = document.createElement('button');
+                  btn.type = 'button';
+                  btn.className = 'kg-relation-item';
+                  const strong = document.createElement('strong');
+                  strong.textContent = `${item.rel} · ${item.other.label}`;
+                  const span = document.createElement('span');
+                  span.textContent = (item.other.kind === 'post' || item.other.kind === 'project')
+                    ? `${kindNames[item.other.kind]} · ${item.other.date || ''}`
+                    : `${kindNames[item.other.kind]} · ${item.other.count || 1} 篇`;
+                  btn.appendChild(strong);
+                  btn.appendChild(span);
+                  btn.addEventListener('click', () => {
+                    selectedNode = item.other;
+                    if (centerSelect) centerSelect.value = '';
+                    targetCamX = width / 2 - selectedNode.x * targetScale;
+                    targetCamY = height / 2 - selectedNode.y * targetScale;
+                    simAlpha = Math.max(simAlpha, 0.35);
+                    updateInspector(selectedNode);
+                  });
+                  li.appendChild(btn);
+                  relListEl.appendChild(li);
+                });
+              }
+            };
+
+            const colorForKind = (kind, isLight) => {
+              if (kind === 'category') return isLight ? '#0d9488' : '#2dd4bf';
+              if (kind === 'post') return isLight ? '#0284c7' : '#38bdf8';
+              if (kind === 'project') return isLight ? '#6366f1' : '#a78bfa';
+              return isLight ? '#d97706' : '#fbbf24';
+            };
+
+            const getEdgeControlPoint = (e) => {
+              const sx = e.source.x;
+              const sy = e.source.y;
+              const tx = e.target.x;
+              const ty = e.target.y;
+              const mx = (sx + tx) * 0.5;
+              const my = (sy + ty) * 0.5;
+              const dx = tx - sx;
+              const dy = ty - sy;
+              return {
+                cx: mx - dy * e.curveSign,
+                cy: my + dx * e.curveSign
+              };
+            };
+
+            const stepPhysics = (timestamp) => {
+              camX += (targetCamX - camX) * 0.18;
+              camY += (targetCamY - camY) * 0.18;
+              scale += (targetScale - scale) * 0.18;
+
+              if (dragNode || simAlpha > 0.01) {
+                const activeK = dragNode ? 0.38 : simAlpha;
+                for (let i = 0; i < edges.length; i++) {
+                  const e = edges[i];
+                  if (e.kind === 'tag' && e.source !== dragNode && e.target !== dragNode) continue;
+                  const s = e.source;
+                  const t = e.target;
+                  const dx = t.x - s.x;
+                  const dy = t.y - s.y;
+                  const d = Math.sqrt(dx * dx + dy * dy) || 1;
+                  const rest = 125;
+                  const f = (d - rest) * 0.032 * activeK;
+                  const fx = (dx / d) * f;
+                  const fy = (dy / d) * f;
+                  if (s !== dragNode) { s.vx += fx; s.vy += fy; }
+                  if (t !== dragNode) { t.vx -= fx; t.vy -= fy; }
+                }
+
+                for (let i = 0; i < nodes.length; i++) {
+                  const n = nodes[i];
+                  if (n === dragNode) continue;
+                  n.vx += (n.baseX - n.x) * 0.055;
+                  n.vy += (n.baseY - n.y) * 0.055;
+                  n.x += Math.max(-8, Math.min(8, n.vx));
+                  n.y += Math.max(-8, Math.min(8, n.vy));
+                  n.vx *= 0.74;
+                  n.vy *= 0.74;
+                }
+
+                if (!dragNode) {
+                  simAlpha *= 0.93;
+                }
+              }
+
+              // Subtle ambient harmonic drift
+              if (motionEnabled && timestamp) {
+                const amp = mode === 'mini' ? 1.4 : 1.7;
+                for (let i = 0; i < nodes.length; i++) {
+                  const n = nodes[i];
+                  if (n === dragNode) continue;
+                  const driftX = Math.sin(timestamp * n.freq + n.phaseX) * amp;
+                  const driftY = Math.cos(timestamp * (n.freq * 0.88) + n.phaseY) * amp;
+                  n.x = n.x * 0.92 + (n.baseX + driftX) * 0.08;
+                  n.y = n.y * 0.92 + (n.baseY + driftY) * 0.08;
+                }
+              }
+            };
+
+            const drawRoundedPill = (x, y, w, h, r) => {
+              const radius = Math.min(r, w / 2, h / 2);
+              ctx.beginPath();
+              if (typeof ctx.roundRect === 'function') {
+                ctx.roundRect(x, y, w, h, radius);
+              } else {
+                ctx.moveTo(x + radius, y);
+                ctx.arcTo(x + w, y, x + w, y + h, radius);
+                ctx.arcTo(x + w, y + h, x, y + h, radius);
+                ctx.arcTo(x, y + h, x, y, radius);
+                ctx.arcTo(x, y, x + w, y, radius);
+                ctx.closePath();
+              }
+            };
+
+            const render = (timestamp = 0) => {
+              const isLight = document.documentElement.getAttribute('data-scheme') !== 'dark';
+              ctx.save();
+              ctx.clearRect(0, 0, width, height);
+
+              // Crisp Studio Dot-Matrix Backdrop
+              ctx.fillStyle = isLight ? 'rgba(15, 23, 42, 0.055)' : 'rgba(148, 163, 184, 0.07)';
+              const gridStep = 26;
+              const startX = ((camX % gridStep) + gridStep) % gridStep;
+              const startY = ((camY % gridStep) + gridStep) % gridStep;
+              for (let x = startX; x < width; x += gridStep) {
+                for (let y = startY; y < height; y += gridStep) {
+                  ctx.fillRect(x, y, 1.15, 1.15);
+                }
+              }
+
+              ctx.translate(camX, camY);
+              ctx.scale(scale, scale);
+
+              // 0. Draw Soft Nebula Zone Halos behind all 6 Category Constellation Hubs
+              nodes.forEach((n) => {
+                if (n.kind !== 'category') return;
+                const isLeft = leftCategoryNames.has(n.label);
+                const zoneRadius = isLeft ? 195 : 230;
+                const grad = ctx.createRadialGradient(n.x, n.y, 12, n.x, n.y, zoneRadius);
+                if (!isLeft) {
+                  grad.addColorStop(0, isLight ? 'rgba(99, 102, 241, 0.065)' : 'rgba(139, 92, 246, 0.095)');
+                  grad.addColorStop(1, 'rgba(99, 102, 241, 0)');
+                } else {
+                  grad.addColorStop(0, isLight ? 'rgba(13, 148, 136, 0.075)' : 'rgba(45, 212, 191, 0.10)');
+                  grad.addColorStop(1, 'rgba(13, 148, 136, 0)');
+                }
+                ctx.beginPath();
+                ctx.arc(n.x, n.y, zoneRadius, 0, Math.PI * 2);
+                ctx.fillStyle = grad;
+                ctx.fill();
+              });
+
+              const hopSet = getHopSet(selectedNode || defaultInspectorNode, hopLimit);
+              const focusNode = hoveredNode || selectedNode;
+              const directNeighbors = new Set();
+              if (focusNode) {
+                directNeighbors.add(focusNode.id);
+                edges.forEach((e) => {
+                  if (e.source.id === focusNode.id) directNeighbors.add(e.target.id);
+                  if (e.target.id === focusNode.id) directNeighbors.add(e.source.id);
+                });
+              }
+
+              // 1. Draw Symmetric Curved Quadratic Bézier Star-Cluster Edges on Both Hemispheres
+              edges.forEach((e, idx) => {
+                if (!isNodeVisible(e.source, hopSet) || !isNodeVisible(e.target, hopSet)) return;
+                const isHighlighted = focusNode && (e.source.id === focusNode.id || e.target.id === focusNode.id);
+                const isLeftStarSpoke = Boolean(e.isLeftStarSpoke);
+                const isHubBridge = e.kind === 'hub-bridge';
+                const isPrimaryCluster = Boolean(e.isPrimaryClusterEdge);
+                const isRightCategorySpoke = e.kind === 'category' && !isLeftStarSpoke;
+
+                // Suppress right-side category wheel spokes and cross-cluster secondary chords in idle view
+                // so both hemispheres render clean, symmetric radial star clusters, while lighting up all connections on hover/click!
+                if (isRightCategorySpoke && !isHighlighted) {
+                  return;
+                }
+                if (isHubBridge && focusNode && !isHighlighted) {
+                  return;
+                }
+                if (!isHighlighted && !isLeftStarSpoke && !isHubBridge && !isPrimaryCluster) {
+                  return;
+                }
+
+                const { cx, cy } = getEdgeControlPoint(e);
+
+                if (isHighlighted) {
+                  ctx.beginPath();
+                  ctx.moveTo(e.source.x, e.source.y);
+                  ctx.quadraticCurveTo(cx, cy, e.target.x, e.target.y);
+                  ctx.strokeStyle = isLight ? 'rgba(13, 148, 136, 0.20)' : 'rgba(45, 212, 191, 0.25)';
+                  ctx.lineWidth = 4.4 / scale;
+                  ctx.stroke();
+                }
+
+                ctx.beginPath();
+                ctx.moveTo(e.source.x, e.source.y);
+                ctx.quadraticCurveTo(cx, cy, e.target.x, e.target.y);
+
+                if (isHighlighted) {
+                  ctx.strokeStyle = isLight ? 'rgba(13, 148, 136, 0.88)' : 'rgba(45, 212, 191, 0.92)';
+                  ctx.lineWidth = 1.85 / scale;
+                } else if (isLeftStarSpoke) {
+                  const dimmed = Boolean(focusNode);
+                  ctx.strokeStyle = isLight
+                    ? (dimmed ? 'rgba(2, 132, 199, 0.05)' : 'rgba(2, 132, 199, 0.24)')
+                    : (dimmed ? 'rgba(56, 189, 248, 0.06)' : 'rgba(56, 189, 248, 0.28)');
+                  ctx.lineWidth = 1.05 / scale;
+                } else if (isHubBridge) {
+                  ctx.strokeStyle = isLight ? 'rgba(99, 102, 241, 0.20)' : 'rgba(167, 139, 250, 0.24)';
+                  ctx.lineWidth = 1.15 / scale;
+                } else if (isPrimaryCluster) {
+                  const dimmed = Boolean(focusNode);
+                  ctx.strokeStyle = isLight
+                    ? (dimmed ? 'rgba(99, 102, 241, 0.04)' : 'rgba(99, 102, 241, 0.18)')
+                    : (dimmed ? 'rgba(167, 139, 250, 0.05)' : 'rgba(167, 139, 250, 0.22)');
+                  ctx.lineWidth = 0.95 / scale;
+                } else {
+                  ctx.strokeStyle = isLight ? 'rgba(15, 23, 42, 0.022)' : 'rgba(148, 163, 184, 0.028)';
+                  ctx.lineWidth = 0.65 / scale;
+                }
+                ctx.stroke();
+
+                // 2. Animated Directional Flow Particles on Spotlight, Left Star Spokes & Hub-Bridge Edges
+                const shouldPulse = motionEnabled && (
+                  isHighlighted ||
+                  (!focusNode && isLeftStarSpoke) ||
+                  (!focusNode && isHubBridge) ||
+                  (!focusNode && isPrimaryCluster && idx % 3 === 0)
+                );
+
+                if (shouldPulse) {
+                  const speed = isHighlighted ? 0.00054 : 0.00032;
+                  const t = ((timestamp * speed) + e.phase) % 1;
+                  const inv = 1 - t;
+                  const px = inv * inv * e.source.x + 2 * inv * t * cx + t * t * e.target.x;
+                  const py = inv * inv * e.source.y + 2 * inv * t * cy + t * t * e.target.y;
+
+                  const pRadius = (isHighlighted ? 2.6 : 1.85) / Math.max(0.55, scale);
+                  ctx.beginPath();
+                  ctx.arc(px, py, pRadius * 2.3, 0, Math.PI * 2);
+                  ctx.fillStyle = isLeftStarSpoke && !isHighlighted
+                    ? (isLight ? 'rgba(2, 132, 199, 0.22)' : 'rgba(56, 189, 248, 0.28)')
+                    : (isLight ? 'rgba(13, 148, 136, 0.24)' : 'rgba(45, 212, 191, 0.30)');
+                  ctx.fill();
+
+                  ctx.beginPath();
+                  ctx.arc(px, py, pRadius, 0, Math.PI * 2);
+                  ctx.fillStyle = isLeftStarSpoke && !isHighlighted
+                    ? (isLight ? '#0284c7' : '#38bdf8')
+                    : (isLight ? '#0d9488' : '#5eead4');
+                  ctx.fill();
+                }
+              });
+
+              // 3. Draw Multi-Ring Nodes (Quartz / Obsidian Style)
+              const pulseWave = motionEnabled ? (Math.sin(timestamp * 0.003) * 0.5 + 0.5) : 0.5;
+              const labelCandidates = [];
+
+              nodes.forEach((n, idx) => {
+                if (!isNodeVisible(n, hopSet)) return;
+                const isFocus = focusNode && focusNode.id === n.id;
+                const isNeighbor = !focusNode || directNeighbors.has(n.id);
+                const alpha = isNeighbor ? 1 : 0.15;
+                const col = colorForKind(n.kind, isLight);
+
+                const targetR = n.radius * (isFocus ? 1.32 : (focusNode && isNeighbor ? 1.12 : 1));
+                n.rRender += (targetR - n.rRender) * 0.22;
+
+                ctx.save();
+                ctx.globalAlpha = alpha;
+
+                if (n.kind === 'category' || isFocus || n.featured) {
+                  const haloPad = isFocus ? (6.2 + pulseWave * 2.8) : n.kind === 'category' ? (4.8 + pulseWave * 1.8) : 2.8;
+                  ctx.beginPath();
+                  ctx.arc(n.x, n.y, n.rRender + haloPad, 0, Math.PI * 2);
+                  ctx.fillStyle = isFocus
+                    ? (isLight ? 'rgba(13, 148, 136, 0.22)' : 'rgba(45, 212, 191, 0.28)')
+                    : (isLight ? 'rgba(13, 148, 136, 0.12)' : 'rgba(45, 212, 191, 0.16)');
+                  ctx.fill();
+                }
+
+                // Main node circle
+                ctx.beginPath();
+                ctx.arc(n.x, n.y, n.rRender, 0, Math.PI * 2);
+                ctx.fillStyle = col;
+                ctx.fill();
+
+                ctx.lineWidth = (isFocus ? 2.5 : 1.5) / Math.max(0.45, scale);
+                ctx.strokeStyle = isLight ? '#ffffff' : '#0b0f17';
+                ctx.stroke();
+
+                // Inner core dot for category hubs & focused node
+                if (n.kind === 'category' || isFocus) {
+                  ctx.beginPath();
+                  ctx.arc(n.x, n.y, Math.max(2.2, n.rRender * 0.34), 0, Math.PI * 2);
+                  ctx.fillStyle = isLight ? '#ffffff' : '#0b0f17';
+                  ctx.fill();
+                }
+
+                ctx.restore();
+
+                const showLabel =
+                  n.kind === 'category' ||
+                  isFocus ||
+                  (mode === 'mini' && (n.kind === 'category' || n.featured)) ||
+                  (mode === 'full' && (
+                    n.kind === 'post' ||
+                    (focusNode && directNeighbors.has(n.id)) ||
+                    n.kind === 'tag' ||
+                    (n.kind === 'project' && (n.featured || idx % 4 === 0)) ||
+                    scale > 0.92
+                  ));
+
+                if (showLabel && alpha > 0.35) {
+                  const priority = isFocus ? 100
+                    : n.kind === 'category' ? 95
+                    : (focusNode && directNeighbors.has(n.id)) ? 88
+                    : n.kind === 'tag' ? 76 + Math.min(10, n.count || 0)
+                    : n.kind === 'post' ? 72
+                    : (n.kind === 'project' && n.featured) ? 68
+                    : 45;
+                  labelCandidates.push({ n, isFocus, priority, alpha });
+                }
+              });
+
+              // 4. Collision-Free Frosted Pill Label Pass with generous breathing room
+              labelCandidates.sort((a, b) => b.priority - a.priority);
+              const placedBoxes = [];
+
+              labelCandidates.forEach(({ n, isFocus, alpha }) => {
+                const fontSize = Math.max(9.5, Math.min(12.2, (n.kind === 'category' ? 11.8 : isFocus ? 11.4 : 9.8) / Math.max(0.68, scale * 0.88)));
+                const maxLen = mode === 'mini' ? 10 : (isFocus ? 24 : n.kind === 'post' ? 13 : 12);
+                const cleanTitle = n.label
+                  .replace(/^现代化技术博客构建总计划[：:]\s*/, '01 · ')
+                  .replace(/^[^：:]+[：:]\s*/, '');
+                const text = cleanTitle.length > maxLen ? cleanTitle.slice(0, maxLen - 1) + '…' : cleanTitle;
+                const labelY = n.y + n.rRender + (5.2 / Math.max(0.68, scale));
+
+                ctx.font = `${n.kind === 'category' || isFocus ? '600' : '500'} ${fontSize}px -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif`;
+                const textW = ctx.measureText(text).width;
+                const padX = 5.5 / Math.max(0.68, scale);
+                const padY = 2.6 / Math.max(0.68, scale);
+                const margin = (mode === 'mini' ? 6 : 10) / Math.max(0.68, scale);
+                const box = {
+                  x1: n.x - textW * 0.5 - padX,
+                  y1: labelY - padY,
+                  x2: n.x + textW * 0.5 + padX,
+                  y2: labelY + fontSize + padY * 1.4
+                };
+
+                if (!isFocus && n.kind !== 'category') {
+                  const overlaps = placedBoxes.some(
+                    (b) => !(
+                      box.x2 + margin < b.x1 ||
+                      box.x1 - margin > b.x2 ||
+                      box.y2 + margin < b.y1 ||
+                      box.y1 - margin > b.y2
+                    )
+                  );
+                  if (overlaps) return;
+                }
+                placedBoxes.push(box);
+
+                ctx.save();
+                ctx.globalAlpha = alpha;
+
+                // Frosted pill background for crisp contrast against lines
+                drawRoundedPill(box.x1, box.y1, box.x2 - box.x1, box.y2 - box.y1, 5 / Math.max(0.68, scale));
+                ctx.fillStyle = isFocus
+                  ? (isLight ? 'rgba(13, 148, 136, 0.94)' : 'rgba(13, 148, 136, 0.92)')
+                  : n.kind === 'category'
+                    ? (isLight ? 'rgba(255, 255, 255, 0.95)' : 'rgba(17, 24, 39, 0.94)')
+                    : (isLight ? 'rgba(255, 255, 255, 0.86)' : 'rgba(17, 24, 39, 0.84)');
+                ctx.fill();
+
+                ctx.lineWidth = 0.85 / Math.max(0.68, scale);
+                ctx.strokeStyle = isFocus
+                  ? (isLight ? '#0f766e' : '#5eead4')
+                  : (isLight ? 'rgba(15, 23, 42, 0.10)' : 'rgba(248, 250, 252, 0.12)');
+                ctx.stroke();
+
+                ctx.textAlign = 'center';
+                ctx.textBaseline = 'top';
+                ctx.fillStyle = isFocus
+                  ? '#ffffff'
+                  : n.kind === 'category'
+                    ? (isLight ? '#0d9488' : '#5eead4')
+                    : (isLight ? '#0f172a' : '#f1f5f9');
+                ctx.fillText(text, n.x, labelY);
+                ctx.restore();
+              });
+
+              ctx.restore();
+            };
+
+            let rafId = 0;
+            const tick = (timestamp) => {
+              if (isInViewport) {
+                stepPhysics(timestamp);
+                render(timestamp);
+              }
+              const cameraMoving =
+                Math.abs(targetCamX - camX) > 0.08 ||
+                Math.abs(targetCamY - camY) > 0.08 ||
+                Math.abs(targetScale - scale) > 0.001;
+
+              if (motionEnabled || dragNode || simAlpha > 0.01 || cameraMoving) {
+                rafId = requestAnimationFrame(tick);
+              } else {
+                rafId = 0;
+              }
+            };
+
+            const ensureLoop = () => {
+              if (!rafId) {
+                rafId = requestAnimationFrame(tick);
+              }
+            };
+
+            let hasInitializedCamera = false;
+            const resize = () => {
+              const parent = canvas.parentElement;
+              if (!parent) return;
+              const rect = parent.getBoundingClientRect();
+              const dpr = Math.min(window.devicePixelRatio || 1, 2);
+              width = Math.max(240, rect.width || (mode === 'mini' ? 270 : 720));
+              height = Math.max(200, rect.height || (mode === 'mini' ? 220 : 560));
+              canvas.width = width * dpr;
+              canvas.height = height * dpr;
+              ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+              if (!hasInitializedCamera) {
+                hasInitializedCamera = true;
+                fitCamera(true);
+              }
+              render(performance.now());
+              ensureLoop();
+            };
+
+            const screenToWorld = (sx, sy) => ({
+              x: (sx - camX) / scale,
+              y: (sy - camY) / scale
+            });
+
+            const findNodeAt = (sx, sy) => {
+              const pt = screenToWorld(sx, sy);
+              const hopSet = getHopSet(selectedNode || defaultInspectorNode, hopLimit);
+              for (let i = nodes.length - 1; i >= 0; i--) {
+                const n = nodes[i];
+                if (!isNodeVisible(n, hopSet)) continue;
+                const dx = pt.x - n.x;
+                const dy = pt.y - n.y;
+                const r = n.rRender + 6 / scale;
+                if (dx * dx + dy * dy <= r * r) return n;
+              }
+              return null;
+            };
+
+            canvas.addEventListener('pointerdown', (e) => {
+              const rect = canvas.getBoundingClientRect();
+              const sx = e.clientX - rect.left;
+              const sy = e.clientY - rect.top;
+              pointerDownPos = { x: sx, y: sy };
+              didDrag = false;
+              const hit = findNodeAt(sx, sy);
+              if (hit) {
+                dragNode = hit;
+                simAlpha = 0.8;
+                ensureLoop();
+              } else {
+                isPanning = true;
+                panStart = { x: e.clientX - targetCamX, y: e.clientY - targetCamY };
+              }
+              try { canvas.setPointerCapture(e.pointerId); } catch (_) {}
+            });
+
+            canvas.addEventListener('pointermove', (e) => {
+              const rect = canvas.getBoundingClientRect();
+              const sx = e.clientX - rect.left;
+              const sy = e.clientY - rect.top;
+
+              if (dragNode) {
+                const dist = Math.hypot(sx - pointerDownPos.x, sy - pointerDownPos.y);
+                if (dist > 3) {
+                  didDrag = true;
+                  const pt = screenToWorld(sx, sy);
+                  dragNode.x = pt.x;
+                  dragNode.y = pt.y;
+                  dragNode.baseX = pt.x * 0.65 + dragNode.baseX * 0.35;
+                  dragNode.baseY = pt.y * 0.65 + dragNode.baseY * 0.35;
+                  simAlpha = 0.9;
+                  ensureLoop();
+                }
+                return;
+              }
+
+              if (isPanning) {
+                const dist = Math.hypot(sx - pointerDownPos.x, sy - pointerDownPos.y);
+                if (dist > 3) didDrag = true;
+                targetCamX = e.clientX - panStart.x;
+                targetCamY = e.clientY - panStart.y;
+                camX = targetCamX;
+                camY = targetCamY;
+                render(performance.now());
+                ensureLoop();
+                return;
+              }
+
+              const hit = findNodeAt(sx, sy);
+              if (hit !== hoveredNode) {
+                hoveredNode = hit;
+                canvas.style.cursor = hit ? 'pointer' : 'grab';
+                if (miniHint) {
+                  miniHint.textContent = hit ? `点击打开：${hit.label}` : '悬停查看脉冲流向 · 点击节点跳转';
+                }
+                ensureLoop();
+                if (!motionEnabled) render(performance.now());
+              }
+            });
+
+            const endPointer = () => {
+              if (!didDrag) {
+                if (dragNode) {
+                  const now = Date.now();
+                  if (mode === 'mini' && dragNode.url) {
+                    window.location.href = dragNode.url;
+                  } else if (lastClickedNode === dragNode && now - lastClickTime < 360 && dragNode.url) {
+                    window.location.href = dragNode.url;
+                  } else {
+                    selectedNode = dragNode;
+                    lastClickedNode = dragNode;
+                    lastClickTime = now;
+                    updateInspector(selectedNode);
+                    ensureLoop();
+                    if (!motionEnabled) render(performance.now());
+                  }
+                } else {
+                  selectedNode = null;
+                  if (centerSelect) centerSelect.value = '';
+                  ensureLoop();
+                  if (!motionEnabled) render(performance.now());
+                }
+              } else if (dragNode) {
+                simAlpha = 0.65;
+                ensureLoop();
+              }
+              dragNode = null;
+              isPanning = false;
+            };
+
+            canvas.addEventListener('pointerup', endPointer);
+            canvas.addEventListener('pointercancel', endPointer);
+
+            canvas.addEventListener('wheel', (e) => {
+              e.preventDefault();
+              const rect = canvas.getBoundingClientRect();
+              const mx = e.clientX - rect.left;
+              const my = e.clientY - rect.top;
+              const factor = e.deltaY < 0 ? 1.14 : 0.88;
+              const nextScale = Math.min(2.4, Math.max(0.24, targetScale * factor));
+              targetCamX = mx - ((mx - targetCamX) / targetScale) * nextScale;
+              targetCamY = my - ((my - targetCamY) / targetScale) * nextScale;
+              targetScale = nextScale;
+              ensureLoop();
+            }, { passive: false });
+
+            if (toggleMotionBtn) {
+              toggleMotionBtn.addEventListener('click', () => {
+                motionEnabled = !motionEnabled;
+                toggleMotionBtn.setAttribute('aria-pressed', String(motionEnabled));
+                toggleMotionBtn.classList.toggle('is-active', motionEnabled);
+                toggleMotionBtn.textContent = motionEnabled ? '脉冲动效：开启' : '脉冲动效：静止';
+                if (motionEnabled) ensureLoop();
+                else render(performance.now());
+              });
+            }
+
+            if (clearSelectBtn) {
+              clearSelectBtn.addEventListener('click', () => {
+                selectedNode = null;
+                if (centerSelect) centerSelect.value = '';
+                ensureLoop();
+                if (!motionEnabled) render(performance.now());
+              });
+            }
+
+            if (centerSelect) {
+              centerSelect.addEventListener('change', () => {
+                const id = centerSelect.value;
+                if (!id) {
+                  selectedNode = null;
+                  fitCamera(false);
+                  ensureLoop();
+                  return;
+                }
+                const found = nodeMap.get(id);
+                if (found) {
+                  selectedNode = found;
+                  targetCamX = width / 2 - found.x * targetScale;
+                  targetCamY = height / 2 - found.y * targetScale;
+                  updateInspector(selectedNode);
+                }
+                ensureLoop();
+              });
+            }
+
+            if (searchInput) {
+              searchInput.addEventListener('input', () => {
+                searchQuery = searchInput.value.trim().toLowerCase();
+                render(performance.now());
+                ensureLoop();
+              });
+            }
+
+            typeBtns.forEach((btn) => {
+              btn.addEventListener('click', () => {
+                const t = btn.getAttribute('data-kg-type');
+                if (!t) return;
+                if (visibleKinds.has(t) && visibleKinds.size > 1) {
+                  visibleKinds.delete(t);
+                  btn.setAttribute('aria-pressed', 'false');
+                } else {
+                  visibleKinds.add(t);
+                  btn.setAttribute('aria-pressed', 'true');
+                }
+                render(performance.now());
+                ensureLoop();
+              });
+            });
+
+            if (hopInput) {
+              hopInput.addEventListener('input', () => {
+                hopLimit = Number(hopInput.value) || 3;
+                if (hopLabel) {
+                  hopLabel.textContent = hopLimit >= 3 ? '全局' : `${hopLimit} 跳`;
+                }
+                render(performance.now());
+                ensureLoop();
+              });
+            }
+
+            if (relayoutBtn) {
+              relayoutBtn.addEventListener('click', () => {
+                computeEquilibriumLayout(Math.random() * Math.PI);
+                simAlpha = 0.75;
+                fitCamera(false);
+                ensureLoop();
+              });
+            }
+
+            fitBtns.forEach((btn) => {
+              btn.addEventListener('click', () => {
+                fitCamera(false);
+                ensureLoop();
+              });
+            });
+
+            if (zoomInBtn) {
+              zoomInBtn.addEventListener('click', () => {
+                const nextScale = Math.min(2.4, targetScale * 1.22);
+                targetCamX = width / 2 - ((width / 2 - targetCamX) / targetScale) * nextScale;
+                targetCamY = height / 2 - ((height / 2 - targetCamY) / targetScale) * nextScale;
+                targetScale = nextScale;
+                ensureLoop();
+              });
+            }
+            if (zoomOutBtn) {
+              zoomOutBtn.addEventListener('click', () => {
+                const nextScale = Math.max(0.24, targetScale / 1.22);
+                targetCamX = width / 2 - ((width / 2 - targetCamX) / targetScale) * nextScale;
+                targetCamY = height / 2 - ((height / 2 - targetCamY) / targetScale) * nextScale;
+                targetScale = nextScale;
+                ensureLoop();
+              });
+            }
+            if (zoomResetBtn) {
+              zoomResetBtn.addEventListener('click', () => {
+                fitCamera(false);
+                ensureLoop();
+              });
+            }
+
+            if (toggleRightBtn && bodyEl) {
+              toggleRightBtn.addEventListener('click', () => {
+                const collapsed = bodyEl.classList.toggle('is-right-collapsed');
+                const inspector = root.querySelector('[data-kg-inspector]');
+                if (inspector) inspector.hidden = collapsed;
+                toggleRightBtn.textContent = collapsed ? '展开详情栏' : '收起详情栏';
+                setTimeout(() => {
+                  resize();
+                  fitCamera(false);
+                  ensureLoop();
+                }, 20);
+              });
+            }
+
+            if ('IntersectionObserver' in window) {
+              const visObs = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                  isInViewport = entry.isIntersecting;
+                  if (isInViewport) ensureLoop();
+                });
+              }, { threshold: 0.05 });
+              visObs.observe(canvas);
+            }
+
+            window.addEventListener('resize', resize);
+            if ('ResizeObserver' in window && canvas.parentElement) {
+              new ResizeObserver(() => resize()).observe(canvas.parentElement);
+            }
+            const observer = new MutationObserver(() => render(performance.now()));
+            observer.observe(document.documentElement, { attributes: true, attributeFilter: ['data-scheme'] });
+
+            resize();
+            updateInspector(defaultInspectorNode);
+            ensureLoop();
+          });
+        };
+
+        const mountPage = () => {
+          updateScrollUI();
+          mountGraphs();
+
+          // 0. Ensure External Links Open Safely in New Tab (Prevents iframe X-Frame-Options errors)
+          document.querySelectorAll('a[href]').forEach((a) => {
+            const href = a.getAttribute('href') || '';
+            if (/^https?:\/\//i.test(href)) {
+              try {
+                const u = new URL(href);
+                if (u.hostname === 'qingning.co' && window.location.hostname !== 'qingning.co') {
+                  a.setAttribute('href', u.pathname + u.search + u.hash);
+                } else if (u.origin !== window.location.origin) {
+                  a.setAttribute('target', '_blank');
+                  a.setAttribute('rel', 'noopener noreferrer');
+                }
+              } catch (_) {}
+            }
+          });
+
+          // 1. Light / Dark Theme Toggle
+          const themeBtn = document.querySelector('[data-theme-toggle]');
+          if (themeBtn && !themeBtn.__bound) {
+            themeBtn.__bound = true;
+            themeBtn.addEventListener('click', () => {
+              const root = document.documentElement;
+              const next = root.getAttribute('data-scheme') === 'dark' ? 'light' : 'dark';
+              root.setAttribute('data-scheme', next);
+              try { localStorage.setItem('qingning.scheme', next); } catch (_) {}
+              const meta = document.querySelector('meta[name="theme-color"]');
+              if (meta) meta.setAttribute('content', next === 'dark' ? '#0b0f17' : '#f4f6f9');
+            });
+          }
+
+          // 2. Mobile Menu Toggle
+          const menuBtn = document.querySelector('[data-menu-toggle]');
+          const mobileNav = document.querySelector('[data-mobile-nav]');
+          if (menuBtn && mobileNav && !menuBtn.__bound) {
+            menuBtn.__bound = true;
+            menuBtn.addEventListener('click', () => {
+              const open = mobileNav.hidden;
+              mobileNav.hidden = !open;
+              mobileNav.classList.toggle('is-open', open);
+              menuBtn.setAttribute('aria-expanded', String(open));
+            });
+          }
+
+          // 3. Back to Top
+          const toTop = document.querySelector('[data-to-top]');
+          if (toTop && !toTop.__bound) {
+            toTop.__bound = true;
+            toTop.addEventListener('click', () => {
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+          }
+
+          // 4. Code Copy Button & Language Label
+          document.querySelectorAll('.article-content figure.highlight, .article-content > pre').forEach((block) => {
+            if (block.__copyBound) return;
+            block.__copyBound = true;
+            const lang = block.getAttribute('data-lang');
+            if (lang && lang !== 'plain' && !block.querySelector('.code-lang')) {
+              const tag = document.createElement('span');
+              tag.className = 'code-lang';
+              tag.setAttribute('aria-hidden', 'true');
+              tag.textContent = lang;
+              block.appendChild(tag);
+            }
+            if (block.querySelector('.code-copy')) return;
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'code-copy';
+            btn.textContent = '复制';
+            btn.addEventListener('click', async () => {
+              const codeEl = block.querySelector('td.code pre') || block.querySelector('code') || block;
+              const text = (codeEl.innerText || codeEl.textContent || '').replace(/\n+$/, '');
+              try {
+                await navigator.clipboard.writeText(text);
+                btn.textContent = '已复制';
+                setTimeout(() => { btn.textContent = '复制'; }, 1600);
+              } catch (_) {}
+            });
+            block.appendChild(btn);
+          });
+
+          // 4b. Wrap Markdown Tables in .table-scroll for Full-Width Desktop & Smooth Mobile Scroll
+          document.querySelectorAll('.article-content table:not(.highlight table)').forEach((table) => {
+            if (table.parentElement && table.parentElement.classList.contains('table-scroll')) return;
+            const wrapper = document.createElement('div');
+            wrapper.className = 'table-scroll';
+            table.parentNode.insertBefore(wrapper, table);
+            wrapper.appendChild(table);
+          });
+
+          // 5. Animated GIF opt-in & In-Page Image Zoom Lightbox
+          const prefersReduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          document.querySelectorAll('.article-content img[data-animated-src]').forEach((img) => {
+            if (!prefersReduce) {
+              const anim = img.getAttribute('data-animated-src');
+              if (anim) img.setAttribute('src', anim);
+            }
+          });
+
+          const lightbox = document.querySelector('[data-image-lightbox]');
+          const lightboxImg = document.querySelector('[data-lightbox-img]');
+          const lightboxCaption = document.querySelector('[data-lightbox-caption]');
+          const lightboxClose = document.querySelector('[data-lightbox-close]');
+
+          if (lightbox && lightboxImg) {
+            const closeLb = () => {
+              lightbox.hidden = true;
+              lightboxImg.setAttribute('src', '');
+            };
+            if (lightboxClose && !lightboxClose.__bound) {
+              lightboxClose.__bound = true;
+              lightboxClose.addEventListener('click', closeLb);
+            }
+            if (!lightbox.__bound) {
+              lightbox.__bound = true;
+              lightbox.addEventListener('click', (e) => {
+                if (e.target === lightbox) closeLb();
+              });
+            }
+
+            document.querySelectorAll('.article-content figure a[href^="/images/"], .article-cover img').forEach((el) => {
+              if (el.__lbBound) return;
+              el.__lbBound = true;
+              el.style.cursor = 'zoom-in';
+              el.addEventListener('click', (e) => {
+                if (e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0) return;
+                e.preventDefault();
+                const isLink = el.tagName === 'A';
+                const img = isLink ? el.querySelector('img') : el;
+                const src = isLink ? el.getAttribute('href') : el.getAttribute('src');
+                if (!src) return;
+                lightboxImg.setAttribute('src', src);
+                lightboxImg.setAttribute('alt', (img && img.getAttribute('alt')) || '');
+                const fig = el.closest('figure');
+                const cap = fig ? fig.querySelector('figcaption') : null;
+                if (lightboxCaption) {
+                  lightboxCaption.textContent = cap ? cap.textContent : ((img && img.getAttribute('alt')) || '');
+                }
+                lightbox.hidden = false;
+              });
+            });
+          }
+
+          // 6. Article TOC Active Spy & Collapse Toggle (Auto-collapse on <=1024px so mobile readers see the title immediately)
+          const tocNav = document.querySelector('[data-article-toc]');
+          const tocToggle = document.querySelector('[data-toc-toggle]');
+          const tocList = document.querySelector('[data-toc-list]');
+          if (tocToggle && tocList && !tocToggle.__bound) {
+            tocToggle.__bound = true;
+            if (window.innerWidth <= 1024) {
+              tocList.hidden = true;
+              if (tocNav) tocNav.classList.add('is-collapsed');
+              tocToggle.setAttribute('aria-expanded', 'false');
+              tocToggle.textContent = '展开';
+            }
+            tocToggle.addEventListener('click', () => {
+              const hidden = !tocList.hidden;
+              tocList.hidden = hidden;
+              if (tocNav) tocNav.classList.toggle('is-collapsed', hidden);
+              tocToggle.setAttribute('aria-expanded', String(!hidden));
+              tocToggle.textContent = hidden ? '展开' : '收起';
+            });
+          }
+
+          const tocLinks = Array.from(document.querySelectorAll('[data-toc-list] a'));
+          if (tocLinks.length > 0 && 'IntersectionObserver' in window) {
+            const targets = tocLinks
+              .map((a) => {
+                const hash = a.getAttribute('href') || '';
+                if (!hash.startsWith('#')) return null;
+                return document.getElementById(decodeURIComponent(hash.slice(1)));
+              })
+              .filter(Boolean);
+
+            const spy = new IntersectionObserver((entries) => {
+              entries.forEach((entry) => {
+                if (!entry.isIntersecting) return;
+                const id = entry.target.id;
+                tocLinks.forEach((a) => {
+                  const match = decodeURIComponent((a.getAttribute('href') || '').slice(1)) === id;
+                  a.classList.toggle('is-active', match);
+                });
+              });
+            }, { rootMargin: '-72px 0px -70% 0px' });
+
+            targets.forEach((t) => spy.observe(t));
+          }
+
+          // 7. Projects Directory Interactive Filtering
+          const projCards = Array.from(document.querySelectorAll('[data-project-card]'));
+          if (projCards.length > 0) {
+            const filterBtns = Array.from(document.querySelectorAll('[data-project-filter]'));
+            const searchInput = document.querySelector('[data-project-search]');
+            const statusEl = document.querySelector('[data-project-status]');
+            const emptyEl = document.querySelector('[data-project-empty]');
+            const resetBtn = document.querySelector('[data-project-reset]');
+            let currentGroup = 'all';
+
+            const applyFilter = () => {
+              const q = searchInput ? searchInput.value.trim().toLowerCase() : '';
+              let shown = 0;
+              projCards.forEach((card) => {
+                const grp = card.getAttribute('data-group') || '';
+                const text = (card.getAttribute('data-search') || '').toLowerCase();
+                const ok = (currentGroup === 'all' || grp === currentGroup) && (!q || text.includes(q));
+                card.hidden = !ok;
+                if (ok) shown += 1;
+              });
+              if (statusEl) statusEl.textContent = `显示 ${shown} / ${projCards.length} 个项目`;
+              if (emptyEl) emptyEl.hidden = shown > 0;
+            };
+
+            filterBtns.forEach((btn) => {
+              if (btn.__bound) return;
+              btn.__bound = true;
+              btn.addEventListener('click', () => {
+                currentGroup = btn.getAttribute('data-project-filter') || 'all';
+                filterBtns.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+                applyFilter();
+              });
+            });
+            if (searchInput && !searchInput.__bound) {
+              searchInput.__bound = true;
+              searchInput.addEventListener('input', applyFilter);
+            }
+            if (resetBtn && !resetBtn.__bound) {
+              resetBtn.__bound = true;
+              resetBtn.addEventListener('click', () => {
+                currentGroup = 'all';
+                if (searchInput) searchInput.value = '';
+                filterBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.getAttribute('data-project-filter') === 'all')));
+                applyFilter();
+              });
+            }
+          }
+
+          // 8. Subscribe Page Copy RSS Button
+          const copyRssBtn = document.querySelector('[data-copy-rss]');
+          if (copyRssBtn && !copyRssBtn.__bound) {
+            copyRssBtn.__bound = true;
+            copyRssBtn.addEventListener('click', async () => {
+              const url = copyRssBtn.getAttribute('data-copy-rss') || '';
+              try {
+                await navigator.clipboard.writeText(url);
+                copyRssBtn.textContent = '已复制订阅地址';
+                setTimeout(() => { copyRssBtn.textContent = '复制订阅地址'; }, 1800);
+              } catch (_) {}
+            });
+          }
+
+          // 9. Search Modal
+          const dialog = document.querySelector('[data-search-dialog]');
+          const openBtn = document.querySelector('[data-search-open]');
+          const closeBtn = document.querySelector('[data-search-close]');
+          const input = document.querySelector('[data-search-input]');
+          const resultsEl = document.querySelector('[data-search-results]');
+          const metaEl = document.querySelector('[data-search-meta]');
+
+          const loadSearch = async () => {
+            if (searchCache) return searchCache;
+            try {
+              const res = await fetch('/search.json');
+              searchCache = await res.json();
+            } catch (_) {
+              searchCache = [];
+            }
+            return searchCache;
+          };
+
+          const openSearch = async () => {
+            if (!dialog) return;
+            dialog.hidden = false;
+            if (input) input.focus();
+            await loadSearch();
+          };
+
+          const closeSearch = () => {
+            if (dialog) dialog.hidden = true;
+          };
+
+          if (openBtn && !openBtn.__bound) {
+            openBtn.__bound = true;
+            openBtn.addEventListener('click', openSearch);
+          }
+          if (closeBtn && !closeBtn.__bound) {
+            closeBtn.__bound = true;
+            closeBtn.addEventListener('click', closeSearch);
+          }
+          if (dialog && !dialog.__bound) {
+            dialog.__bound = true;
+            dialog.addEventListener('click', (e) => {
+              if (e.target === dialog) closeSearch();
+            });
+          }
+          if (input && !input.__bound) {
+            input.__bound = true;
+            input.addEventListener('input', async () => {
+              const q = input.value.trim().toLowerCase();
+              const list = await loadSearch();
+              if (!resultsEl || !metaEl) return;
+              resultsEl.innerHTML = '';
+              if (!q) {
+                metaEl.textContent = '输入关键词开始搜索';
+                return;
+              }
+              const matched = list.filter((item) => {
+                const hay = `${item.title || ''} ${(item.tags || []).join(' ')} ${(item.categories || []).join(' ')} ${item.content || ''}`.toLowerCase();
+                return hay.includes(q);
+              }).slice(0, 12);
+              metaEl.textContent = `找到 ${matched.length} 篇相关文章`;
+              matched.forEach((item) => {
+                const a = document.createElement('a');
+                a.className = 'search-result';
+                a.href = item.url;
+                const strong = document.createElement('strong');
+                strong.textContent = item.title;
+                const span = document.createElement('span');
+                span.textContent = (item.content || '').slice(0, 90) + '…';
+                const small = document.createElement('small');
+                small.textContent = `${(item.date || '').slice(0, 10)} · ${(item.categories || []).join(' / ') || '技术笔记'}`;
+                a.appendChild(strong);
+                a.appendChild(span);
+                a.appendChild(small);
+                resultsEl.appendChild(a);
+              });
+            });
+          }
+        };
+
+        document.addEventListener('keydown', (e) => {
+          const dialog = document.querySelector('[data-search-dialog]');
+          const lightbox = document.querySelector('[data-image-lightbox]');
+          if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+            e.preventDefault();
+            const openBtn = document.querySelector('[data-search-open]');
+            if (openBtn) openBtn.click();
+          } else if (e.key === 'Escape') {
+            if (lightbox && !lightbox.hidden) lightbox.hidden = true;
+            else if (dialog && !dialog.hidden) dialog.hidden = true;
+          }
+        });
+
+        mountPage();
+      })();
+    </script></body></html>

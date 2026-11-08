@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" width="1200" height="580" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', 'WenQuanYi Zen Hei', sans-serif">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#cbd5e1" fill-opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="580" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="8" y="8" width="1184" height="564" rx="12" fill="url(#grid)"/>
+
+  <rect x="44" y="24" width="1112" height="72" rx="12" fill="#0f172a"/>
+  <rect x="64" y="42" width="6" height="36" rx="3" fill="#f59e0b"/>
+  <text x="84" y="56" fill="#f8fafc" font-size="19" font-weight="700">技术文稿结构 / SVG 图解哈希校验与发布前隐私脱敏检查矩阵</text>
+  <text x="84" y="80" fill="#94a3b8" font-size="13">通过构建期脚本自动校验 Front Matter / 断链 / 矢量图完整性与敏感凭据脱敏</text>
+
+  
+      <g>
+        <rect x="44" y="118" width="352" height="154" rx="12" fill="#ffffff" stroke="#0d9488" stroke-width="1.5"/>
+        <rect x="44" y="118" width="352" height="36" rx="12" fill="#f0fdfa"/>
+        <text x="60" y="141" fill="#0d9488" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">CHECK 01</text>
+        <text x="140" y="141" fill="#0f172a" font-size="14" font-weight="700">Front Matter 显式发布状态</text>
+        <text x="60" y="180" fill="#334155" font-size="12.5">防止未完成草稿被意外编译进公开目录 / RSS 或搜索索引</text>
+        <rect x="58" y="196" width="324" height="32" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+        <text x="68" y="217" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">draft: false + published: true</text>
+        <text x="60" y="252" fill="#0d9488" font-size="12" font-weight="600">✓ 互补布尔值校验，拦截泄漏草稿</text>
+      </g>
+    
+
+      <g>
+        <rect x="424" y="118" width="352" height="154" rx="12" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+        <rect x="424" y="118" width="352" height="36" rx="12" fill="#f0f9ff"/>
+        <text x="440" y="141" fill="#0284c7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">CHECK 02</text>
+        <text x="520" y="141" fill="#0f172a" font-size="14" font-weight="700">可复现代码块与参数说明</text>
+        <text x="440" y="180" fill="#334155" font-size="12.5">避免只贴残缺片段或混入无法直接执行的提示符输出</text>
+        <rect x="438" y="196" width="324" height="32" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+        <text x="448" y="217" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5"># 注释说明前置条件 / 权限与预期返回</text>
+        <text x="440" y="252" fill="#0284c7" font-size="12" font-weight="600">✓ 区分输入命令与核验输出</text>
+      </g>
+    
+
+      <g>
+        <rect x="804" y="118" width="352" height="154" rx="12" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5"/>
+        <rect x="804" y="118" width="352" height="36" rx="12" fill="#eef2ff"/>
+        <text x="820" y="141" fill="#4f46e5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">CHECK 03</text>
+        <text x="900" y="141" fill="#0f172a" font-size="14" font-weight="700">原生 SVG 架构图哈希核对</text>
+        <text x="820" y="180" fill="#334155" font-size="12.5">防止配图文件丢失 / 尺寸变形或被替换为低清位图</text>
+        <rect x="818" y="196" width="324" height="32" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+        <text x="828" y="217" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">docs/article-diagrams.json (SHA-256)</text>
+        <text x="820" y="252" fill="#4f46e5" font-size="12" font-weight="600">✓ 逐文件核对字节数与 SHA-256 摘要</text>
+      </g>
+    
+
+      <g>
+        <rect x="44" y="294" width="352" height="154" rx="12" fill="#ffffff" stroke="#059669" stroke-width="1.5"/>
+        <rect x="44" y="294" width="352" height="36" rx="12" fill="#ecfdf5"/>
+        <text x="60" y="317" fill="#059669" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">CHECK 04</text>
+        <text x="140" y="317" fill="#0f172a" font-size="14" font-weight="700">全站内部链接与锚点契约</text>
+        <text x="60" y="356" fill="#334155" font-size="12.5">修改章节标题或移动文章路径后导致书签与内链失效</text>
+        <rect x="58" y="372" width="324" height="32" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+        <text x="68" y="393" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">docs/article-anchor-contract.json</text>
+        <text x="60" y="428" fill="#059669" font-size="12" font-weight="600">✓ 验证全部 href/src 与历史 #id 可达</text>
+      </g>
+    
+
+      <g>
+        <rect x="424" y="294" width="352" height="154" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+        <rect x="424" y="294" width="352" height="36" rx="12" fill="#f5f3ff"/>
+        <text x="440" y="317" fill="#7c3aed" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">CHECK 05</text>
+        <text x="520" y="317" fill="#0f172a" font-size="14" font-weight="700">受控分类与标签词表检查</text>
+        <text x="440" y="356" fill="#334155" font-size="12.5">防止同义词拼写发散（如 docker/Docker）产生碎片化单篇页</text>
+        <rect x="438" y="372" width="324" height="32" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+        <text x="448" y="393" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">node tools/check-tags.js</text>
+        <text x="440" y="428" fill="#7c3aed" font-size="12" font-weight="600">✓ 严格对齐 6 大分类与 16 个标准标签</text>
+      </g>
+    
+
+      <g>
+        <rect x="804" y="294" width="352" height="154" rx="12" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/>
+        <rect x="804" y="294" width="352" height="36" rx="12" fill="#fffbeb"/>
+        <text x="820" y="317" fill="#d97706" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">CHECK 06</text>
+        <text x="900" y="317" fill="#0f172a" font-size="14" font-weight="700">私钥 / Token 与内网 IP 脱敏</text>
+        <text x="820" y="356" fill="#334155" font-size="12.5">防止 SSH 私钥 / API 密钥或真实公网 IP 随静态产物发布</text>
+        <rect x="818" y="372" width="324" height="32" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+        <text x="828" y="393" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">RFC 5737 (198.51.100.x) &amp; example.com</text>
+        <text x="820" y="428" fill="#d97706" font-size="12" font-weight="600">✓ 正则扫描源码与 public/ 阻断凭据泄漏</text>
+      </g>
+    
+
+  <rect x="44" y="484" width="1112" height="64" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <circle cx="72" cy="516" r="6" fill="#d97706"/>
+  <text x="90" y="510" fill="#0f172a" font-size="13" font-weight="600">校验流水线：每次执行 npm run check 均按顺序跑完上述 6 项检查，任一环节失败即返回非零退出码阻断发布</text>
+  <text x="90" y="532" fill="#b45309" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Command: npm run check | Secret Scan: Enabled | Broken Links: 0</text>
+</svg>

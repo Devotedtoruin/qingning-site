@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">开源工具与工作流集成评估模型</title>
+  <desc id="desc">从输入触发、核心处理引擎到输出产物与权限边界的四步评估链路。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4b574b"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="520" rx="20" fill="#f9f8f3"/>
+  <g font-family="system-ui, sans-serif" fill="#202b23">
+    <text x="44" y="54" font-size="28" font-weight="700">开源项目工程化接入：输入、执行、验证与权限边界</text>
+
+    <g>
+      <rect x="44" y="96" width="248" height="190" rx="14" fill="#eef1e8" stroke="#4b574b" stroke-width="2"/>
+      <text x="168" y="142" font-size="22" text-anchor="middle" font-weight="700">1. 触发与上下文</text>
+      <text x="168" y="180" font-size="17" text-anchor="middle">CLI 参数 / 配置文件</text>
+      <text x="168" y="210" font-size="17" text-anchor="middle">Skill 规则 / 宿主插件入口</text>
+      <text x="168" y="240" font-size="16" text-anchor="middle" fill="#4b574b">最小化环境依赖</text>
+    </g>
+
+    <g>
+      <rect x="342" y="96" width="248" height="190" rx="14" fill="#f1efe7" stroke="#4b574b" stroke-width="2"/>
+      <text x="466" y="142" font-size="22" text-anchor="middle" font-weight="700">2. 核心执行与转换</text>
+      <text x="466" y="180" font-size="17" text-anchor="middle">本地运行时 / 模型调用</text>
+      <text x="466" y="210" font-size="17" text-anchor="middle">结构化解析与状态流转</text>
+      <text x="466" y="240" font-size="16" text-anchor="middle" fill="#4b574b">关注延迟与失败回退</text>
+    </g>
+
+    <g>
+      <rect x="640" y="96" width="248" height="190" rx="14" fill="#eef1e8" stroke="#4b574b" stroke-width="2"/>
+      <text x="764" y="142" font-size="22" text-anchor="middle" font-weight="700">3. 产物与可逆验收</text>
+      <text x="764" y="180" font-size="17" text-anchor="middle">标准格式导出 / 代码补丁</text>
+      <text x="764" y="210" font-size="17" text-anchor="middle">自动化测试或人工复核</text>
+      <text x="764" y="240" font-size="16" text-anchor="middle" fill="#4b574b">不直接覆盖生产主分支</text>
+    </g>
+
+    <g>
+      <rect x="938" y="96" width="218" height="190" rx="14" fill="#f1efe7" stroke="#4b574b" stroke-width="2"/>
+      <text x="1047" y="142" font-size="22" text-anchor="middle" font-weight="700">4. 安全与维护边界</text>
+      <text x="1047" y="180" font-size="17" text-anchor="middle">许可证与依赖审计</text>
+      <text x="1047" y="210" font-size="17" text-anchor="middle">敏感数据与外发控制</text>
+      <text x="1047" y="240" font-size="16" text-anchor="middle" fill="#4b574b">适配版本锁定与升级</text>
+    </g>
+
+    <path d="M 292 191 L 332 191" fill="none" stroke="#4b574b" stroke-width="3" marker-end="url(#arrow)"/>
+    <path d="M 590 191 L 630 191" fill="none" stroke="#4b574b" stroke-width="3" marker-end="url(#arrow)"/>
+    <path d="M 888 191 L 928 191" fill="none" stroke="#4b574b" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <rect x="44" y="336" width="1112" height="136" rx="14" fill="#fbfaf5" stroke="#4b574b" stroke-width="2"/>
+    <text x="600" y="384" font-size="20" text-anchor="middle" font-weight="700">选型判断基准：先隔离试用，再纳入日常工具链</text>
+    <text x="600" y="420" font-size="17" text-anchor="middle" fill="#4b574b">核对高频痛点是否匹配、数据是否可导出、宿主版本是否兼容，避免为低频需求引入常驻后台与高权限依赖。</text>
+  </g>
+</svg>

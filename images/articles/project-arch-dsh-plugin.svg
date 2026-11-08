@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', 'WenQuanYi Zen Hei', sans-serif">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#cbd5e1" fill-opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="440" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="8" y="8" width="1184" height="424" rx="12" fill="url(#grid)"/>
+
+  <rect x="44" y="24" width="1112" height="72" rx="12" fill="#0f172a"/>
+  <rect x="64" y="42" width="6" height="36" rx="3" fill="#38bdf8"/>
+  <text x="84" y="56" fill="#f8fafc" font-size="18.5" font-weight="700">桌面 AI 工作台与知识库插件（Plugin）宿主挂载与数据同步架构</text>
+  <text x="84" y="80" fill="#94a3b8" font-size="13">通过生命周期钩子接入宿主侧边栏 / 输入框与本地笔记库，实现状态隔离与平滑增量渲染</text>
+  <text x="1132" y="56" text-anchor="end" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">PLUGIN &amp; WORKBENCH EXTENSION</text>
+
+  
+      <g>
+        <rect x="44" y="118" width="352" height="224" rx="12" fill="#ffffff" stroke="#38bdf8" stroke-width="1.5"/>
+        <rect x="44" y="118" width="352" height="40" rx="12" fill="#0f172a"/>
+        <text x="62" y="143" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">01 / HOST HOOKS</text>
+        <text x="62" y="184" fill="#0f172a" font-size="15.5" font-weight="700">宿主生命周期与事件拦截</text>
+        <text x="62" y="210" fill="#475569" font-size="12.5">监听工作台会话切换 / 输入框变更或笔记保存事件，通过防抖与 AbortController 控制并发。</text>
+        <rect x="60" y="228" width="320" height="44" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+        <text x="72" y="255" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">onMount / onInput / onVaultChange</text>
+        <rect x="60" y="282" width="320" height="44" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+        <text x="72" y="309" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">✓ 页面卸载时自动清理事件监听器</text>
+      </g>
+      
+        <line x1="396" y1="230" x2="424" y2="230" stroke="#38bdf8" stroke-width="2.2"/>
+        <polygon points="424,230 415,225 415,235" fill="#38bdf8"/>
+      
+    
+
+      <g>
+        <rect x="424" y="118" width="352" height="224" rx="12" fill="#ffffff" stroke="#38bdf8" stroke-width="1.5"/>
+        <rect x="424" y="118" width="352" height="40" rx="12" fill="#0f172a"/>
+        <text x="442" y="143" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">02 / INDEX &amp; ROUTER</text>
+        <text x="442" y="184" fill="#0f172a" font-size="15.5" font-weight="700">本地知识图谱与多模型路由</text>
+        <text x="442" y="210" fill="#475569" font-size="12.5">解析 Markdown 双链与 Front Matter 构建本地索引，或对多上游模型接口执行健康探测与切换。</text>
+        <rect x="440" y="228" width="320" height="44" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+        <text x="452" y="255" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">AST Parser + Endpoint Failover</text>
+        <rect x="440" y="282" width="320" height="44" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+        <text x="452" y="309" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">✓ 本地优先存储，异常自动降级</text>
+      </g>
+      
+        <line x1="776" y1="230" x2="804" y2="230" stroke="#38bdf8" stroke-width="2.2"/>
+        <polygon points="804,230 795,225 795,235" fill="#38bdf8"/>
+      
+    
+
+      <g>
+        <rect x="804" y="118" width="352" height="224" rx="12" fill="#ffffff" stroke="#38bdf8" stroke-width="1.5"/>
+        <rect x="804" y="118" width="352" height="40" rx="12" fill="#0f172a"/>
+        <text x="822" y="143" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">03 / UI SURFACE</text>
+        <text x="822" y="184" fill="#0f172a" font-size="15.5" font-weight="700">非侵入式面板与快捷交互</text>
+        <text x="822" y="210" fill="#475569" font-size="12.5">在宿主侧边栏 / Dock 栏或输入框内联层渲染结果，保持原生快捷键与亮暗主题一致。</text>
+        <rect x="820" y="228" width="320" height="44" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+        <text x="832" y="255" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Sidebar Tree / Ghost Text / Canvas</text>
+        <rect x="820" y="282" width="320" height="44" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+        <text x="832" y="309" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">✓ 零宿主阻塞，支持全键盘操作</text>
+      </g>
+      
+    
+
+  <rect x="44" y="356" width="1112" height="60" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <circle cx="72" cy="386" r="5.5" fill="#38bdf8"/>
+  <text x="90" y="380" fill="#0f172a" font-size="12.5" font-weight="600">适用范围：DSH 侧边栏与桌面插件 / 模型路由网关 / Obsidian 知识库扩展与可视化图谱工具</text>
+  <text x="90" y="402" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Lifecycle: Scoped Mount/Destroy | Storage: Local Vault / IndexedDB</text>
+</svg>

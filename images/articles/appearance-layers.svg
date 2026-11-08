@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" width="1200" height="580" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', 'WenQuanYi Zen Hei', sans-serif">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#cbd5e1" fill-opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="580" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="8" y="8" width="1184" height="564" rx="12" fill="url(#grid)"/>
+
+  <rect x="44" y="26" width="1112" height="72" rx="12" fill="#0f172a"/>
+  <rect x="64" y="44" width="6" height="36" rx="3" fill="#38bdf8"/>
+  <text x="84" y="58" fill="#f8fafc" font-size="19" font-weight="700">三层视觉表面（Surface Layers） / 色彩配比与无闪烁主题切换架构</text>
+  <text x="84" y="82" fill="#94a3b8" font-size="13">底层画布 / 实色阅读纸面与局部浮层各司其职，通过语义化 CSS 变量实现明暗主题即时切换</text>
+
+  <!-- Left Tree Panel -->
+  <rect x="44" y="124" width="356" height="340" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="64" y="154" fill="#0f172a" font-size="15" font-weight="700">60-30-10 色彩与令牌规范</text>
+  
+      <rect x="64" y="172" width="316" height="58" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+      <rect x="64" y="172" width="6" height="58" rx="3" fill="#0d9488"/>
+      <text x="82" y="196" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">60% --bg-canvas</text>
+      <text x="82" y="216" fill="#475569" font-size="12">底层画布 (#f8fafc / #090d16)</text>
+    
+
+      <rect x="64" y="242" width="316" height="58" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+      <rect x="64" y="242" width="6" height="58" rx="3" fill="#0d9488"/>
+      <text x="82" y="266" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">30% --bg-surface</text>
+      <text x="82" y="286" fill="#475569" font-size="12">实色阅读纸面 (#ffffff / #111827)</text>
+    
+
+      <rect x="64" y="312" width="316" height="58" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+      <rect x="64" y="312" width="6" height="58" rx="3" fill="#0d9488"/>
+      <text x="82" y="336" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">10% --accent</text>
+      <text x="82" y="356" fill="#475569" font-size="12">松石青交互强调色 (#0d9488 / #2dd4bf)</text>
+    
+
+      <rect x="64" y="382" width="316" height="58" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+      <rect x="64" y="382" width="6" height="58" rx="3" fill="#0d9488"/>
+      <text x="82" y="406" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">Zero-Pill Metadata</text>
+      <text x="82" y="426" fill="#475569" font-size="12">日期与分类采用纯文本加中点分隔</text>
+    
+
+  <!-- Right 3-Tier Stack -->
+  
+      <rect x="424" y="124" width="732" height="98" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+      <rect x="444" y="140" width="176" height="24" rx="6" fill="#e2e8f0"/>
+      <text x="532" y="156" text-anchor="middle" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">LAYER 01 / CANVAS</text>
+      <text x="634" y="157" fill="#0f172a" font-size="15" font-weight="700">底层全局画布（Canvas Background）</text>
+      <text x="444" y="184" fill="#334155" font-size="12.5">承载页面外围留白与柔和视口边界，降低大屏幕阅读时的边缘眩光。</text>
+      <text x="444" y="206" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">body { background-color: var(--bg-canvas); color: var(--text-primary); }</text>
+    
+
+      <rect x="424" y="238" width="732" height="98" rx="12" fill="#f0fdfa" stroke="#5eead4" stroke-width="1.5"/>
+      <rect x="444" y="254" width="176" height="24" rx="6" fill="#ccfbf1"/>
+      <text x="532" y="270" text-anchor="middle" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">LAYER 02 / PAPER</text>
+      <text x="634" y="271" fill="#0f172a" font-size="15" font-weight="700">中层实色阅读纸面（Solid Reading Surface）</text>
+      <text x="444" y="298" fill="#334155" font-size="12.5">文章正文 / 代码块与数据表格严格使用不透明实色背景，禁用模糊毛玻璃以保障字形锐度。</text>
+      <text x="444" y="320" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">.article-main { background: var(--bg-surface); border: 1px solid var(--border-subtle); }</text>
+    
+
+      <rect x="424" y="352" width="732" height="98" rx="12" fill="#eef2ff" stroke="#a5b4fc" stroke-width="1.5"/>
+      <rect x="444" y="368" width="176" height="24" rx="6" fill="#e0e7ff"/>
+      <text x="532" y="384" text-anchor="middle" fill="#4338ca" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">LAYER 03 / ELEVATED</text>
+      <text x="634" y="385" fill="#0f172a" font-size="15" font-weight="700">顶层导航与首帧防闪烁内联脚本（No-FOUC Init）</text>
+      <text x="444" y="412" fill="#334155" font-size="12.5">在 &lt;head&gt; 阻塞阶段同步读取 localStorage 与系统偏好，首帧渲染前即锁定 data-theme 属性。</text>
+      <text x="444" y="434" fill="#4338ca" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">document.documentElement.dataset.theme = savedTheme || systemPreferredTheme;</text>
+    
+
+  <!-- Footer -->
+  <rect x="44" y="484" width="1112" height="64" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <circle cx="72" cy="516" r="6" fill="#0284c7"/>
+  <text x="90" y="510" fill="#0f172a" font-size="13" font-weight="600">视觉准则：正文阅读区对比度保持 11.5:1 以上，暗色模式降亮字重并提升行距以消除光晕重影</text>
+  <text x="90" y="532" fill="#0369a1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Contrast: WCAG AAA | Backdrop-Filter on Prose: Disabled | FOUC: 0ms</text>
+</svg>

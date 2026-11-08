@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" width="1200" height="580" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', 'WenQuanYi Zen Hei', sans-serif">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#cbd5e1" fill-opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="580" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="8" y="8" width="1184" height="564" rx="12" fill="url(#grid)"/>
+
+  <rect x="44" y="26" width="1112" height="72" rx="12" fill="#0f172a"/>
+  <rect x="64" y="44" width="6" height="36" rx="3" fill="#2dd4bf"/>
+  <text x="84" y="58" fill="#f8fafc" font-size="19" font-weight="700">Bash 脚本两种执行方式对比：source 当前进程加载与 ./script.sh 子进程隔离</text>
+  <text x="84" y="82" fill="#94a3b8" font-size="13">环境变量加载脚本使用 source 注入当前 Shell，独立部署脚本使用 ./script.sh 在隔离子进程中运行</text>
+
+  <!-- Track A (Top) -->
+  <rect x="44" y="116" width="1112" height="162" rx="14" fill="#fff1f2" stroke="#fecdd3" stroke-width="1.5"/>
+  <rect x="62" y="136" width="160" height="122" rx="10" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.2"/>
+  <text x="142" y="172" text-anchor="middle" fill="#9f1239" font-size="12" font-weight="700">SOURCE / DOT (.)</text>
+  <text x="142" y="198" text-anchor="middle" fill="#881337" font-size="15" font-weight="700">当前 Shell 进程内执行</text>
+  <text x="142" y="224" text-anchor="middle" fill="#9f1239" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">共享 PID 与变量空间</text>
+  
+        <g>
+          <rect x="240" y="144" width="202" height="106" rx="10" fill="#ffffff" stroke="#fda4af" stroke-width="1.5"/>
+          <rect x="240" y="144" width="202" height="6" rx="3" fill="#e11d48"/>
+          <text x="254" y="172" fill="#e11d48" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">01 INVOKE</text>
+          <text x="254" y="196" fill="#0f172a" font-size="14" font-weight="700">调用 source 加载</text>
+          <text x="254" y="218" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">source ./env.sh</text>
+          <text x="254" y="238" fill="#64748b" font-size="11.5">不创建新进程，沿用当前 PID</text>
+        </g>
+        
+          <line x1="442" y1="197" x2="470" y2="197" stroke="#e11d48" stroke-width="2"/>
+          <polygon points="470,197 462,192 462,202" fill="#e11d48"/>
+        
+      
+
+        <g>
+          <rect x="470" y="144" width="202" height="106" rx="10" fill="#ffffff" stroke="#fda4af" stroke-width="1.5"/>
+          <rect x="470" y="144" width="202" height="6" rx="3" fill="#e11d48"/>
+          <text x="484" y="172" fill="#e11d48" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">02 MUTATE</text>
+          <text x="484" y="196" fill="#0f172a" font-size="14" font-weight="700">直接修改当前环境</text>
+          <text x="484" y="218" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">export PATH=...; cd</text>
+          <text x="484" y="238" fill="#64748b" font-size="11.5">变量与工作目录变更直接生效</text>
+        </g>
+        
+          <line x1="672" y1="197" x2="700" y2="197" stroke="#e11d48" stroke-width="2"/>
+          <polygon points="700,197 692,192 692,202" fill="#e11d48"/>
+        
+      
+
+        <g>
+          <rect x="700" y="144" width="202" height="106" rx="10" fill="#ffffff" stroke="#fda4af" stroke-width="1.5"/>
+          <rect x="700" y="144" width="202" height="6" rx="3" fill="#e11d48"/>
+          <text x="714" y="172" fill="#e11d48" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">03 HAZARD</text>
+          <text x="714" y="196" fill="#0f172a" font-size="14" font-weight="700">exit 会关闭当前终端</text>
+          <text x="714" y="218" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">exit 1 -&gt; 断开 SSH!</text>
+          <text x="714" y="238" fill="#64748b" font-size="11.5">被 source 的脚本切忌直接调 exit</text>
+        </g>
+        
+          <line x1="902" y1="197" x2="930" y2="197" stroke="#e11d48" stroke-width="2"/>
+          <polygon points="930,197 922,192 922,202" fill="#e11d48"/>
+        
+      
+
+        <g>
+          <rect x="930" y="144" width="202" height="106" rx="10" fill="#ffffff" stroke="#fda4af" stroke-width="1.5"/>
+          <rect x="930" y="144" width="202" height="6" rx="3" fill="#e11d48"/>
+          <text x="944" y="172" fill="#e11d48" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">04 USE CASE</text>
+          <text x="944" y="196" fill="#0f172a" font-size="14" font-weight="700">适用场景：加载配置</text>
+          <text x="944" y="218" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">~/.bashrc / venv</text>
+          <text x="944" y="238" fill="#64748b" font-size="11.5">仅用于初始化环境变量与函数库</text>
+        </g>
+        
+      
+
+  <!-- Track B (Bottom) -->
+  <rect x="44" y="296" width="1112" height="168" rx="14" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5"/>
+  <rect x="62" y="318" width="160" height="124" rx="10" fill="#ccfbf1" stroke="#5eead4" stroke-width="1.2"/>
+  <text x="142" y="354" text-anchor="middle" fill="#115e59" font-size="12" font-weight="700">./SCRIPT.SH (SUBSHELL)</text>
+  <text x="142" y="380" text-anchor="middle" fill="#134e4a" font-size="15" font-weight="700">独立子进程隔离执行</text>
+  <text x="142" y="406" text-anchor="middle" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">独立 PID + 自动回收环境</text>
+  
+        <g>
+          <rect x="240" y="326" width="202" height="106" rx="10" fill="#ffffff" stroke="#5eead4" stroke-width="1.5"/>
+          <rect x="240" y="326" width="202" height="6" rx="3" fill="#0d9488"/>
+          <text x="254" y="354" fill="#0d9488" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">01 FORK+EXEC</text>
+          <text x="254" y="378" fill="#0f172a" font-size="14" font-weight="700">内核派发子 Shell</text>
+          <text x="254" y="400" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">./deploy-release.sh</text>
+          <text x="254" y="420" fill="#64748b" font-size="11.5">按 Shebang (#!/usr/bin/env bash) 启动</text>
+        </g>
+        
+          <line x1="442" y1="379" x2="470" y2="379" stroke="#0d9488" stroke-width="2"/>
+          <polygon points="470,379 462,374 462,384" fill="#0d9488"/>
+        
+      
+
+        <g>
+          <rect x="470" y="326" width="202" height="106" rx="10" fill="#ffffff" stroke="#5eead4" stroke-width="1.5"/>
+          <rect x="470" y="326" width="202" height="6" rx="3" fill="#0d9488"/>
+          <text x="484" y="354" fill="#0d9488" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">02 ISOLATE</text>
+          <text x="484" y="378" fill="#0f172a" font-size="14" font-weight="700">变量与目录变更隔离</text>
+          <text x="484" y="400" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">cd /srv/blog (局部)</text>
+          <text x="484" y="420" fill="#64748b" font-size="11.5">子进程内部 cd 不影响父终端目录</text>
+        </g>
+        
+          <line x1="672" y1="379" x2="700" y2="379" stroke="#0d9488" stroke-width="2"/>
+          <polygon points="700,379 692,374 692,384" fill="#0d9488"/>
+        
+      
+
+        <g>
+          <rect x="700" y="326" width="202" height="106" rx="10" fill="#ffffff" stroke="#5eead4" stroke-width="1.5"/>
+          <rect x="700" y="326" width="202" height="6" rx="3" fill="#0d9488"/>
+          <text x="714" y="354" fill="#0d9488" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">03 STRICT MODE</text>
+          <text x="714" y="378" fill="#0f172a" font-size="14" font-weight="700">开启严格错误拦截</text>
+          <text x="714" y="400" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">set -Eeuo pipefail</text>
+          <text x="714" y="420" fill="#64748b" font-size="11.5">未定义变量或管道失败立即终止子进程</text>
+        </g>
+        
+          <line x1="902" y1="379" x2="930" y2="379" stroke="#0d9488" stroke-width="2"/>
+          <polygon points="930,379 922,374 922,384" fill="#0d9488"/>
+        
+      
+
+        <g>
+          <rect x="930" y="326" width="202" height="106" rx="10" fill="#ffffff" stroke="#5eead4" stroke-width="1.5"/>
+          <rect x="930" y="326" width="202" height="6" rx="3" fill="#0d9488"/>
+          <text x="944" y="354" fill="#0d9488" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">04 EXIT CODE</text>
+          <text x="944" y="378" fill="#0f172a" font-size="14" font-weight="700">返回标准退出状态码</text>
+          <text x="944" y="400" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">exit 0 / exit 1</text>
+          <text x="944" y="420" fill="#64748b" font-size="11.5">安全退出回父终端并供 CI 判断成败</text>
+        </g>
+        
+      
+
+  <!-- Footer -->
+  <rect x="44" y="484" width="1112" height="64" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <circle cx="72" cy="516" r="6" fill="#0d9488"/>
+  <text x="90" y="510" fill="#0f172a" font-size="13" font-weight="600">脚本编写约定：自动化运维与发布脚本一律赋予 755 权限并通过子进程执行，环境配置片段仅包含变量声明并使用 return</text>
+  <text x="90" y="532" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Deploy Scripts: ./deploy.sh (Subshell) | Env Files: source env.sh</text>
+</svg>

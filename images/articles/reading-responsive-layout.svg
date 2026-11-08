@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" width="1200" height="580" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', 'WenQuanYi Zen Hei', sans-serif">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#cbd5e1" fill-opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="580" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="8" y="8" width="1184" height="564" rx="12" fill="url(#grid)"/>
+
+  <rect x="44" y="26" width="1112" height="72" rx="12" fill="#0f172a"/>
+  <rect x="64" y="44" width="6" height="36" rx="3" fill="#2dd4bf"/>
+  <text x="84" y="58" fill="#f8fafc" font-size="19" font-weight="700">桌面端双栏长文网格与移动端防横向溢出布局结构</text>
+  <text x="84" y="82" fill="#94a3b8" font-size="13">主阅读栏锁定 65ch~74ch 舒适行宽，代码块与宽表格在各自容器内局部横向滚动</text>
+
+  <!-- Track A (Top) -->
+  <rect x="44" y="116" width="1112" height="162" rx="14" fill="#fff1f2" stroke="#fecdd3" stroke-width="1.5"/>
+  <rect x="62" y="136" width="160" height="122" rx="10" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.2"/>
+  <text x="142" y="172" text-anchor="middle" fill="#9f1239" font-size="12" font-weight="700">DESKTOP &gt;= 1120PX</text>
+  <text x="142" y="198" text-anchor="middle" fill="#881337" font-size="15" font-weight="700">桌面端双栏网格</text>
+  <text x="142" y="224" text-anchor="middle" fill="#9f1239" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">76ch 主栏 + 240px 目录</text>
+  
+        <g>
+          <rect x="240" y="144" width="202" height="106" rx="10" fill="#ffffff" stroke="#fda4af" stroke-width="1.5"/>
+          <rect x="240" y="144" width="202" height="6" rx="3" fill="#e11d48"/>
+          <text x="254" y="172" fill="#e11d48" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">MAIN COLUMN</text>
+          <text x="254" y="196" fill="#0f172a" font-size="14" font-weight="700">正文阅读主栏</text>
+          <text x="254" y="218" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">minmax(0, 76ch)</text>
+          <text x="254" y="238" fill="#64748b" font-size="11.5">每行约 36~42 个汉字，行高 1.78</text>
+        </g>
+        
+          <line x1="442" y1="197" x2="470" y2="197" stroke="#e11d48" stroke-width="2"/>
+          <polygon points="470,197 462,192 462,202" fill="#e11d48"/>
+        
+      
+
+        <g>
+          <rect x="470" y="144" width="202" height="106" rx="10" fill="#ffffff" stroke="#fda4af" stroke-width="1.5"/>
+          <rect x="470" y="144" width="202" height="6" rx="3" fill="#e11d48"/>
+          <text x="484" y="172" fill="#e11d48" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">STICKY TOC</text>
+          <text x="484" y="196" fill="#0f172a" font-size="14" font-weight="700">右侧章节目录栏</text>
+          <text x="484" y="218" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">width: 240px; sticky</text>
+          <text x="484" y="238" fill="#64748b" font-size="11.5">随滚动高亮当前 H2/H3 章节</text>
+        </g>
+        
+          <line x1="672" y1="197" x2="700" y2="197" stroke="#e11d48" stroke-width="2"/>
+          <polygon points="700,197 692,192 692,202" fill="#e11d48"/>
+        
+      
+
+        <g>
+          <rect x="700" y="144" width="202" height="106" rx="10" fill="#ffffff" stroke="#fda4af" stroke-width="1.5"/>
+          <rect x="700" y="144" width="202" height="6" rx="3" fill="#e11d48"/>
+          <text x="714" y="172" fill="#e11d48" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">ISOLATION</text>
+          <text x="714" y="196" fill="#0f172a" font-size="14" font-weight="700">子项最小宽度约束</text>
+          <text x="714" y="218" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">min-width: 0</text>
+          <text x="714" y="238" fill="#64748b" font-size="11.5">阻止超长代码行撑宽 Grid 轨道</text>
+        </g>
+        
+          <line x1="902" y1="197" x2="930" y2="197" stroke="#e11d48" stroke-width="2"/>
+          <polygon points="930,197 922,192 922,202" fill="#e11d48"/>
+        
+      
+
+        <g>
+          <rect x="930" y="144" width="202" height="106" rx="10" fill="#ffffff" stroke="#fda4af" stroke-width="1.5"/>
+          <rect x="930" y="144" width="202" height="6" rx="3" fill="#e11d48"/>
+          <text x="944" y="172" fill="#e11d48" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">TABULAR NUMS</text>
+          <text x="944" y="196" fill="#0f172a" font-size="14" font-weight="700">数字与代码等宽对齐</text>
+          <text x="944" y="218" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">tabular-nums</text>
+          <text x="944" y="238" fill="#64748b" font-size="11.5">表格列与行号垂直对齐</text>
+        </g>
+        
+      
+
+  <!-- Track B (Bottom) -->
+  <rect x="44" y="296" width="1112" height="168" rx="14" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5"/>
+  <rect x="62" y="318" width="160" height="124" rx="10" fill="#ccfbf1" stroke="#5eead4" stroke-width="1.2"/>
+  <text x="142" y="354" text-anchor="middle" fill="#115e59" font-size="12" font-weight="700">MOBILE &lt; 1120PX</text>
+  <text x="142" y="380" text-anchor="middle" fill="#134e4a" font-size="15" font-weight="700">平板与手机单栏</text>
+  <text x="142" y="406" text-anchor="middle" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">100% 视口零横向溢出</text>
+  
+        <g>
+          <rect x="240" y="326" width="202" height="106" rx="10" fill="#ffffff" stroke="#5eead4" stroke-width="1.5"/>
+          <rect x="240" y="326" width="202" height="6" rx="3" fill="#0d9488"/>
+          <text x="254" y="354" fill="#0d9488" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">COLLAPSE TOC</text>
+          <text x="254" y="378" fill="#0f172a" font-size="14" font-weight="700">目录折叠至正文上方</text>
+          <text x="254" y="400" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">aria-expanded=&quot;false&quot;</text>
+          <text x="254" y="420" fill="#64748b" font-size="11.5">点击按钮按需展开章节列表</text>
+        </g>
+        
+          <line x1="442" y1="379" x2="470" y2="379" stroke="#0d9488" stroke-width="2"/>
+          <polygon points="470,379 462,374 462,384" fill="#0d9488"/>
+        
+      
+
+        <g>
+          <rect x="470" y="326" width="202" height="106" rx="10" fill="#ffffff" stroke="#5eead4" stroke-width="1.5"/>
+          <rect x="470" y="326" width="202" height="6" rx="3" fill="#0d9488"/>
+          <text x="484" y="354" fill="#0d9488" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">FLUID TYPE</text>
+          <text x="484" y="378" fill="#0f172a" font-size="14" font-weight="700">流式字号平滑缩放</text>
+          <text x="484" y="400" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">clamp(1rem, ..., 1.1rem)</text>
+          <text x="484" y="420" fill="#64748b" font-size="11.5">避免标题在窄屏下断字孤行</text>
+        </g>
+        
+          <line x1="672" y1="379" x2="700" y2="379" stroke="#0d9488" stroke-width="2"/>
+          <polygon points="700,379 692,374 692,384" fill="#0d9488"/>
+        
+      
+
+        <g>
+          <rect x="700" y="326" width="202" height="106" rx="10" fill="#ffffff" stroke="#5eead4" stroke-width="1.5"/>
+          <rect x="700" y="326" width="202" height="6" rx="3" fill="#0d9488"/>
+          <text x="714" y="354" fill="#0d9488" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">CODE SCROLL</text>
+          <text x="714" y="378" fill="#0f172a" font-size="14" font-weight="700">代码块局部横向滑动</text>
+          <text x="714" y="400" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">figure.highlight</text>
+          <text x="714" y="420" fill="#64748b" font-size="11.5">overflow-x: auto 独立滚动条</text>
+        </g>
+        
+          <line x1="902" y1="379" x2="930" y2="379" stroke="#0d9488" stroke-width="2"/>
+          <polygon points="930,379 922,374 922,384" fill="#0d9488"/>
+        
+      
+
+        <g>
+          <rect x="930" y="326" width="202" height="106" rx="10" fill="#ffffff" stroke="#5eead4" stroke-width="1.5"/>
+          <rect x="930" y="326" width="202" height="6" rx="3" fill="#0d9488"/>
+          <text x="944" y="354" fill="#0d9488" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">TABLE SCROLL</text>
+          <text x="944" y="378" fill="#0f172a" font-size="14" font-weight="700">宽表格包裹容器滑动</text>
+          <text x="944" y="400" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">.table-scroll</text>
+          <text x="944" y="420" fill="#64748b" font-size="11.5">页面整体绝不出现水平滚动条</text>
+        </g>
+        
+      
+
+  <!-- Footer -->
+  <rect x="44" y="484" width="1112" height="64" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <circle cx="72" cy="516" r="6" fill="#0d9488"/>
+  <text x="90" y="510" fill="#0f172a" font-size="13" font-weight="600">排版不变量：无论代码块或参数表有多宽，滚动条严格限制在局部容器内部，绝不破坏页面整体视口宽度</text>
+  <text x="90" y="532" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Measure: 65~74ch | Line-Height: 1.78 | Horizontal Viewport Overflow: 0px</text>
+</svg>

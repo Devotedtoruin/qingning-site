@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', 'WenQuanYi Zen Hei', sans-serif">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#cbd5e1" fill-opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="440" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="8" y="8" width="1184" height="424" rx="12" fill="url(#grid)"/>
+
+  <rect x="44" y="24" width="1112" height="72" rx="12" fill="#0f172a"/>
+  <rect x="64" y="42" width="6" height="36" rx="3" fill="#f59e0b"/>
+  <text x="84" y="56" fill="#f8fafc" font-size="18.5" font-weight="700">自动化安全审计 / 渗透测试沙箱与开源情报图谱（OSINT）执行架构</text>
+  <text x="84" y="80" fill="#94a3b8" font-size="13">在受控授权边界与隔离容器沙箱内执行资产测绘 / 漏洞复现验证与可观测审计报告生成</text>
+  <text x="1132" y="56" text-anchor="end" fill="#f59e0b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">SECURITY AUDIT &amp; OSINT SANDBOX</text>
+
+  
+      <g>
+        <rect x="44" y="118" width="352" height="224" rx="12" fill="#ffffff" stroke="#f59e0b" stroke-width="1.5"/>
+        <rect x="44" y="118" width="352" height="40" rx="12" fill="#0f172a"/>
+        <text x="62" y="143" fill="#f59e0b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">01 / RECON &amp; GRAPH</text>
+        <text x="62" y="184" fill="#0f172a" font-size="15.5" font-weight="700">资产边界测绘与情报图谱关联</text>
+        <text x="62" y="210" fill="#475569" font-size="12.5">采集域名 / 子域 / 开放端口 / 证书记录与代码路由，构建可溯源的实体关联图谱（Graph）。</text>
+        <rect x="60" y="228" width="320" height="44" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+        <text x="72" y="255" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Passive OSINT + AST Route Scanner</text>
+        <rect x="60" y="282" width="320" height="44" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+        <text x="72" y="309" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">✓ 严格限制在显式授权的目标范围内</text>
+      </g>
+      
+        <line x1="396" y1="230" x2="424" y2="230" stroke="#f59e0b" stroke-width="2.2"/>
+        <polygon points="424,230 415,225 415,235" fill="#f59e0b"/>
+      
+    
+
+      <g>
+        <rect x="424" y="118" width="352" height="224" rx="12" fill="#ffffff" stroke="#f59e0b" stroke-width="1.5"/>
+        <rect x="424" y="118" width="352" height="40" rx="12" fill="#0f172a"/>
+        <text x="442" y="143" fill="#f59e0b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">02 / ISOLATED SANDBOX</text>
+        <text x="442" y="184" fill="#0f172a" font-size="15.5" font-weight="700">Docker 隔离沙箱动态验证</text>
+        <text x="442" y="210" fill="#475569" font-size="12.5">在受限容器环境内运行协议探测与 PoC 验证脚本，通过真实响应确认漏洞存在以剔除误报。</text>
+        <rect x="440" y="228" width="320" height="44" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+        <text x="452" y="255" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Ephemeral Container + Network Policy</text>
+        <rect x="440" y="282" width="320" height="44" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+        <text x="452" y="309" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">✓ 沙箱用完即毁，防止越界影响宿主环境</text>
+      </g>
+      
+        <line x1="776" y1="230" x2="804" y2="230" stroke="#f59e0b" stroke-width="2.2"/>
+        <polygon points="804,230 795,225 795,235" fill="#f59e0b"/>
+      
+    
+
+      <g>
+        <rect x="804" y="118" width="352" height="224" rx="12" fill="#ffffff" stroke="#f59e0b" stroke-width="1.5"/>
+        <rect x="804" y="118" width="352" height="40" rx="12" fill="#0f172a"/>
+        <text x="822" y="143" fill="#f59e0b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">03 / AUDIT &amp; REMEDIATION</text>
+        <text x="822" y="184" fill="#0f172a" font-size="15.5" font-weight="700">可复现证据链与修复补丁输出</text>
+        <text x="822" y="210" fill="#475569" font-size="12.5">生成包含请求报文 / CVSS 风险等级 / 代码行号与修复补丁的审计报告，接入 CI 阻断高危变更。</text>
+        <rect x="820" y="228" width="320" height="44" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+        <text x="832" y="255" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">SARIF / Markdown Report + Code Patch</text>
+        <rect x="820" y="282" width="320" height="44" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+        <text x="832" y="309" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">✓ 从漏洞发现到补丁回归验证全链路留痕</text>
+      </g>
+      
+    
+
+  <rect x="44" y="356" width="1112" height="60" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <circle cx="72" cy="386" r="5.5" fill="#f59e0b"/>
+  <text x="90" y="380" fill="#0f172a" font-size="12.5" font-weight="600">安全合规边界：所有自动化扫描与渗透验证工具仅限用于自有资产或已获书面授权的测试环境</text>
+  <text x="90" y="402" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Isolation: Docker Sandbox | Output: Verified PoC + Remediation Patch</text>
+</svg>

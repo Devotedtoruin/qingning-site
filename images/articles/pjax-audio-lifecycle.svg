@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" width="1200" height="580" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Noto Sans SC', 'WenQuanYi Zen Hei', sans-serif">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#cbd5e1" fill-opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="580" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="8" y="8" width="1184" height="564" rx="12" fill="url(#grid)"/>
+
+  <rect x="44" y="26" width="1112" height="72" rx="12" fill="#0f172a"/>
+  <rect x="64" y="44" width="6" height="36" rx="3" fill="#38bdf8"/>
+  <text x="84" y="58" fill="#f8fafc" font-size="19" font-weight="700">双半球六分类知识图谱拓扑 / 全文检索防竞态与组件生命周期管理</text>
+  <text x="84" y="82" fill="#94a3b8" font-size="13">左三右三放射星团布局展示 93 个节点关联，配合 mount/destroy 钩子确保事件监听器零泄漏</text>
+
+  <!-- Left Tree Panel -->
+  <rect x="44" y="124" width="356" height="340" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="64" y="154" fill="#0f172a" font-size="15" font-weight="700">双半球 6 大技术分类星团</text>
+  
+      <rect x="64" y="172" width="316" height="58" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+      <rect x="64" y="172" width="6" height="58" rx="3" fill="#0d9488"/>
+      <text x="82" y="196" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">左半球：Linux 与系统安全</text>
+      <text x="82" y="216" fill="#475569" font-size="12">FHS 目录 / SSH 加固 / 自愈与排障</text>
+    
+
+      <rect x="64" y="242" width="316" height="58" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+      <rect x="64" y="242" width="6" height="58" rx="3" fill="#0d9488"/>
+      <text x="82" y="266" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">左半球：网络与容器架构</text>
+      <text x="82" y="286" fill="#475569" font-size="12">DNS/TLS / Docker 引擎与 Nginx 网关</text>
+    
+
+      <rect x="64" y="312" width="316" height="58" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+      <rect x="64" y="312" width="6" height="58" rx="3" fill="#0d9488"/>
+      <text x="82" y="336" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">左半球：前端与建站工程</text>
+      <text x="82" y="356" fill="#475569" font-size="12">Astro 编译 / 排版网格与图谱生命周期</text>
+    
+
+      <rect x="64" y="382" width="316" height="58" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+      <rect x="64" y="382" width="6" height="58" rx="3" fill="#0d9488"/>
+      <text x="82" y="406" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">右半球：3 大开源项目分类</text>
+      <text x="82" y="426" fill="#475569" font-size="12">AI 与 Agent / 开发创作 / 自托管与安全</text>
+    
+
+  <!-- Right 3-Tier Stack -->
+  
+      <rect x="424" y="124" width="732" height="98" rx="12" fill="#f0fdfa" stroke="#5eead4" stroke-width="1.5"/>
+      <rect x="444" y="140" width="176" height="24" rx="6" fill="#ccfbf1"/>
+      <text x="532" y="156" text-anchor="middle" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">MODULE 01 / GRAPH</text>
+      <text x="634" y="157" fill="#0f172a" font-size="15" font-weight="700">构建期图数据提取与双半球放射星团力导向布局</text>
+      <text x="444" y="184" fill="#334155" font-size="12.5">提取分类 / 标签与文章引用边，按左右半球锚定 6 个分类中心，悬停节点时高亮一跳邻居并淡化背景。</text>
+      <text x="444" y="206" fill="#0f766e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">getKnowledgeGraphData() -&gt; { nodes: 93, edges: 297 } -&gt; Canvas 2D DPR Scaling</text>
+    
+
+      <rect x="424" y="238" width="732" height="98" rx="12" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.5"/>
+      <rect x="444" y="254" width="176" height="24" rx="6" fill="#e0f2fe"/>
+      <text x="532" y="270" text-anchor="middle" fill="#0369a1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">MODULE 02 / SEARCH</text>
+      <text x="634" y="271" fill="#0f172a" font-size="15" font-weight="700">离线全文检索惰性加载与异步请求序号防竞态</text>
+      <text x="444" y="298" fill="#334155" font-size="12.5">首次打开搜索框时拉取并缓存 search.json，通过递增 requestSeq 丢弃过期回调，防止旧结果覆盖新输入。</text>
+      <text x="444" y="320" fill="#0369a1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">const seq = ++activeSeq; const data = await loadSearchIndexOnce(); if (seq !== activeSeq) return;</text>
+    
+
+      <rect x="424" y="352" width="732" height="98" rx="12" fill="#eef2ff" stroke="#a5b4fc" stroke-width="1.5"/>
+      <rect x="444" y="368" width="176" height="24" rx="6" fill="#e0e7ff"/>
+      <text x="532" y="384" text-anchor="middle" fill="#4338ca" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">MODULE 03 / LIFECYCLE</text>
+      <text x="634" y="385" fill="#0f172a" font-size="15" font-weight="700">页面级组件挂载与销毁回收（mountPage / destroyPage）</text>
+      <text x="444" y="412" fill="#334155" font-size="12.5">所有窗口 scroll/resize 监听器与 requestAnimationFrame 句柄统一登记在清理栈中，页面切换时成对释放。</text>
+      <text x="444" y="434" fill="#4338ca" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">window.JournalSite.destroyPage() -&gt; abortController.abort() &amp; cancelAnimationFrame(rafId)</text>
+    
+
+  <!-- Footer -->
+  <rect x="44" y="484" width="1112" height="64" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <circle cx="72" cy="516" r="6" fill="#0284c7"/>
+  <text x="90" y="510" fill="#0f172a" font-size="13" font-weight="600">前端工程纪律：交互组件按页面特征按需挂载，销毁时彻底释放事件监听器与动画帧，保障长会话流畅稳定</text>
+  <text x="90" y="532" fill="#0369a1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Graph: 6 Categories / 93 Nodes | Search: Race-Free | Memory Leaks: 0</text>
+</svg>
