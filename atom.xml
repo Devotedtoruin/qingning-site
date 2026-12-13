@@ -14,7 +14,7 @@
     <id>https://qingning.co/posts/project-house-plan-designer/</id>
     <published>2026-10-05T11:34:36.000Z</published>
     <updated>2026-10-10T11:09:20.000Z</updated>
-    <summary type="text">把户型图变成可交互 2D/3D 装修设计网页的 Skill。</summary>
+    <summary type="text">house-plan-designer 从户型图或建筑图纸中提取墙体和门窗，生成可在浏览器里编辑的装修方案。平面图、三维视图和报价共用一份数据，方便比较不同布局，但自动生成的水电排布只是规划建议，不能直接当施工图。</summary>
   </entry>
   <entry>
     <title>女娲.skill：蒸馏一个人的思维方式、决策启发式和表达 DNA 的 Skill</title>
@@ -22,7 +22,7 @@
     <id>https://qingning.co/posts/project-nuwa-skill/</id>
     <published>2026-10-05T08:25:29.000Z</published>
     <updated>2026-10-09T13:47:03.000Z</updated>
-    <summary type="text">蒸馏一个人的思维方式、决策启发式和表达 DNA 的 Skill。</summary>
+    <summary type="text">女娲.skill 把公众人物在不同领域反复采用的思考框架整理成助手可调用的规则，再用本人公开回答过的问题检验分析方向。遇到资料里从未谈及的话题，助手还应说明哪些判断缺少依据，而不是替当事人下结论。</summary>
   </entry>
   <entry>
     <title>huashu-mac-use：让 Agent 操作 macOS 原生应用的 Skill</title>
@@ -30,7 +30,7 @@
     <id>https://qingning.co/posts/project-huashu-mac-use/</id>
     <published>2026-10-04T09:20:16.000Z</published>
     <updated>2026-10-06T11:49:33.000Z</updated>
-    <summary type="text">让 Agent 操作 macOS 原生应用的 Skill。</summary>
+    <summary type="text">huashu-mac-use 让助手优先通过应用接口和界面控件操作苹果电脑上的原生软件，只有在两者都不可用时才按坐标点击。输入框里虽然能看到文字，发送键却可能仍是灰色，因此还要检查应用是否识别了这次输入。</summary>
   </entry>
   <entry>
     <title>huashu-chrome：让 Agent 操控带登录态 Chrome 的 MCP 插件</title>
@@ -38,7 +38,7 @@
     <id>https://qingning.co/posts/project-huashu-chrome/</id>
     <published>2026-10-04T00:17:37.000Z</published>
     <updated>2026-10-06T00:53:55.000Z</updated>
-    <summary type="text">让 Agent 操控带登录态 Chrome 的 MCP 插件。</summary>
+    <summary type="text">huashu-chrome 让不同的编程助手通过同一个扩展，在用户日常使用的浏览器里处理重复工作。把表格里的客户资料录入网页时，助手能依次填写字段并核对结果，遇到扫码或付款确认时则暂停操作，等用户接手。</summary>
   </entry>
   <entry>
     <title>Web 服务故障排查清单：从 DNS、TCP、TLS 到容器与磁盘的六层诊断流程</title>
@@ -46,7 +46,7 @@
     <id>https://qingning.co/posts/10-production-troubleshooting-checklist/</id>
     <published>2026-10-03T12:45:12.000Z</published>
     <updated>2026-10-05T07:27:08.000Z</updated>
-    <summary type="text">当站点出现无法访问、证书报错或 403/502 异常时，按 DNS、TCP 连通性、宿主机监听、Nginx 网关、Docker 容器与内核资源的顺序逐层定位根因。</summary>
+    <summary type="text">网站打不开时，先区分连接超时、证书错误、403 和 502，再决定从哪一层开始检查。按请求经过的路径依次查看 DNS 记录、端口监听、Nginx 日志和 Docker 容器状态，最后核实主机内存与磁盘余量。</summary>
   </entry>
   <entry>
     <title>huashu-art-motion：35 种艺术风格、9 种解说语法的代码动画 Skill</title>
@@ -54,7 +54,7 @@
     <id>https://qingning.co/posts/project-huashu-art-motion/</id>
     <published>2026-10-03T12:09:29.000Z</published>
     <updated>2026-10-06T09:32:17.000Z</updated>
-    <summary type="text">35 种艺术风格、9 种解说语法的代码动画 Skill。</summary>
+    <summary type="text">huashu-art-motion 把画面风格和讲解方式分开，创作者可以用同一种画风做白板推演或动态图表。动画由代码生成，先渲染静帧检查构图，再导出整段视频；由于没有可视化时间线，修改镜头节奏得回到配置或代码里。</summary>
   </entry>
   <entry>
     <title>Huashu Design：Claude Code 里的 HTML 原生设计 Skill</title>
@@ -62,7 +62,7 @@
     <id>https://qingning.co/posts/project-huashu-design/</id>
     <published>2026-10-03T00:53:45.000Z</published>
     <updated>2026-10-06T22:59:20.000Z</updated>
-    <summary type="text">Claude Code 里的 HTML 原生设计 Skill，做高保真原型和可交付页面。</summary>
+    <summary type="text">Huashu Design 把文字需求转成网页原型或演示文稿，设计方向不明确时，先用六张缩略图比较候选方案。制作手机应用原型时，交付的是一个能点击按钮、切换界面状态的网页文件，方便演示操作流程，但不提供图层编辑功能。</summary>
   </entry>
   <entry>
     <title>FanBox：把文件、终端和改动放进一个驾驶舱</title>
@@ -70,7 +70,7 @@
     <id>https://qingning.co/posts/project-fanbox/</id>
     <published>2026-10-02T09:56:48.000Z</published>
     <updated>2026-10-06T07:33:06.000Z</updated>
-    <summary type="text">vibe coding 驾驶舱：文件、终端和改动一起看。</summary>
+    <summary type="text">FanBox 在 macOS 上按项目文件夹整理编程助手的历史会话，用首条提问作标题，列出每次会话改过的文件。隔天回来可以从列表续上之前的任务；网页版只提供浏览、搜索和预览，不能在内嵌终端继续工作。</summary>
   </entry>
   <entry>
     <title>lieflat-less-ai-tone：基于 283 万字中文语料的去 AI 味 Skill</title>
@@ -78,7 +78,7 @@
     <id>https://qingning.co/posts/project-lieflat-less-ai-tone/</id>
     <published>2026-10-02T01:51:09.000Z</published>
     <updated>2026-10-06T04:08:37.000Z</updated>
-    <summary type="text">基于 283 万字中文语料的去 AI 味 Skill。</summary>
+    <summary type="text">lieflat-less-ai-tone 对比人类作者撰写和模型生成的中文文本，把能区分两类样本的十一项特征写成润色规则。改写时可以补足段首缺失的指代，却不能删掉原文中表示推测的限定词，把可能发生的事写成确定的结论。</summary>
   </entry>
   <entry>
     <title>image-to-code：把 UI 截图、设计稿或 Figma 导出还原成自适应代码和透明切图的 Codex Skill</title>
@@ -86,7 +86,7 @@
     <id>https://qingning.co/posts/project-image-to-code/</id>
     <published>2026-10-01T08:53:21.000Z</published>
     <updated>2026-10-06T12:38:27.000Z</updated>
-    <summary type="text">把 UI 截图、设计稿或 Figma 导出还原成自适应代码和透明切图的 Codex Skill。</summary>
+    <summary type="text">image-to-code 按图层测量移动端设计稿，用代码还原文字和简单图形，把图标与插画另存为透明图片。导出高清图标时，图片本身的像素尺寸可以翻倍，在页面上实际占用的宽度和高度却要保持不变，否则图标会把布局撑开。</summary>
   </entry>
   <entry>
     <title>Linux 容器无人值守运维：故障自愈、Logrotate 日志轮转与原子发布脚本</title>
@@ -94,7 +94,7 @@
     <id>https://qingning.co/posts/09-container-recovery-log-rotation-shell/</id>
     <published>2026-10-01T08:33:29.000Z</published>
     <updated>2026-10-03T03:19:50.000Z</updated>
-    <summary type="text">配置 Docker 容器开机自启与健康检查，使用宿主机 logrotate 配合 USR1 信号按日切分 Nginx 日志，并编写支持秒级回滚的 Bash 发布脚本。</summary>
+    <summary type="text">容器重新启动不代表网站已经可用，日志文件改名也不代表 Nginx 开始写新文件。结合 Docker 健康检查、logrotate 和日志重开信号处理日常维护，再用 Bash 脚本在发布验证失败时切回旧版本。</summary>
   </entry>
   <entry>
     <title>last30days：跨平台检索最近 30 天信息并汇总的 Agent Skill</title>
@@ -102,7 +102,7 @@
     <id>https://qingning.co/posts/project-last30days/</id>
     <published>2026-10-01T07:18:50.000Z</published>
     <updated>2026-10-03T14:05:27.000Z</updated>
-    <summary type="text">跨平台检索最近 30 天信息并汇总的 Agent Skill。</summary>
+    <summary type="text">会见合作方前，可以用 last30days 检索对方近一个月的公开动态，把播客访谈、论坛争议和代码提交记录放在一起对照。各平台可查的时间范围并不一致，某个平台没搜到结果，未必表示这段时间没有相关讨论。</summary>
   </entry>
   <entry>
     <title>i-have-adhd：让 Agent 先给动作、再解释的反啰嗦 Skill</title>
@@ -110,7 +110,7 @@
     <id>https://qingning.co/posts/project-i-have-adhd/</id>
     <published>2026-09-30T11:46:54.000Z</published>
     <updated>2026-10-03T14:54:02.000Z</updated>
-    <summary type="text">让 Agent 先给动作、再解释的反啰嗦 Skill。</summary>
+    <summary type="text">i-have-adhd 用十条写作规则调整编程助手的回答顺序，把要改的文件和下一步操作放在前面，耗时估计则具体到分钟。连续排查错误时，读者不用翻好几屏找线索；讨论架构取舍时，过短的回答却容易省略关键前提。</summary>
   </entry>
   <entry>
     <title>caveman：压缩日志、表格和测试输出的 token 优化 Skill</title>
@@ -118,7 +118,7 @@
     <id>https://qingning.co/posts/project-caveman/</id>
     <published>2026-09-30T03:37:15.000Z</published>
     <updated>2026-10-05T08:09:56.000Z</updated>
-    <summary type="text">压缩日志、表格和测试输出的 token 优化 Skill。</summary>
+    <summary type="text">为给长对话腾出空间，caveman 先精简交给编程助手的表格、日志和测试输出，再要求模型回答时省去铺垫，原样保留命令与报错。它不改写用户的提问，遇到必须逐字比对的材料也不宜自动压缩。</summary>
   </entry>
   <entry>
     <title>archify：把代码库、需求或计划转成可交互架构图的 Agent Skill</title>
@@ -126,7 +126,7 @@
     <id>https://qingning.co/posts/project-archify/</id>
     <published>2026-09-29T11:06:34.000Z</published>
     <updated>2026-10-03T18:22:54.000Z</updated>
-    <summary type="text">把代码库、需求或计划转成可交互架构图的 Agent Skill。</summary>
+    <summary type="text">archify 先把需求或源码中的组件、边界和调用方向写成结构化数据，再由渲染器排成可交互的架构图。讨论缓存未命中时，可以把这条路径高亮并固定在分享链接里，同事打开就能从同一处看起。</summary>
   </entry>
   <entry>
     <title>使用 Docker Compose 与 Nginx 部署静态站点：HTTPS 卸载、缓存与安全响应头</title>
@@ -134,7 +134,7 @@
     <id>https://qingning.co/posts/08-docker-nginx-container-hosting/</id>
     <published>2026-09-29T06:50:11.000Z</published>
     <updated>2026-10-01T13:08:34.000Z</updated>
-    <summary type="text">编写生产级 compose.yaml 与 Nginx 配置文件，以只读卷挂载静态产物与 ECC 证书，配置分级缓存、真实 404 状态码与安全响应头。</summary>
+    <summary type="text">用 Docker Compose 运行 Nginx，把构建好的网页和证书以只读方式挂载到容器。区分 HTML 和静态资源的缓存策略，从响应头检查 HTTPS、缓存与错误页，确认不存在的地址返回真正的 404。</summary>
   </entry>
   <entry>
     <title>taste-skill：给 coding agent 艺术方向、参考图和浏览器检查能力的设计 Skill</title>
@@ -142,7 +142,7 @@
     <id>https://qingning.co/posts/project-taste-skill/</id>
     <published>2026-09-29T03:23:23.000Z</published>
     <updated>2026-10-02T05:08:56.000Z</updated>
-    <summary type="text">给 coding agent 艺术方向、参考图和浏览器检查能力的设计 Skill。</summary>
+    <summary type="text">taste-skill 让编程智能体从客户提供的材料中提炼网页风格，用开放图库补充配图，再检查页面在不同尺寸下的布局。图库照片能烘托氛围，却不能冒充真实门店或产品，商用前还要逐张核对许可和署名要求。</summary>
   </entry>
   <entry>
     <title>Apple Design Skill：基于 Apple HIG 的跨平台 UI/UX 审查 Skill</title>
@@ -150,7 +150,7 @@
     <id>https://qingning.co/posts/project-apple-design-skill/</id>
     <published>2026-09-28T08:45:33.000Z</published>
     <updated>2026-09-30T06:59:50.000Z</updated>
-    <summary type="text">基于 Apple HIG 的跨平台 UI/UX 审查 Skill。</summary>
+    <summary type="text">Apple Design Skill 让编程助手依据苹果人机界面指南检查页面截图或源码，核对文字对比度、控件尺寸和键盘操作。即使没有截图，也能从代码里查找妨碍折叠屏适配的固定宽度，并标出文件和行号。</summary>
   </entry>
   <entry>
     <title>Impeccable：一套设计语言和 61 条检测规则</title>
@@ -158,7 +158,7 @@
     <id>https://qingning.co/posts/project-impeccable/</id>
     <published>2026-09-28T00:17:31.000Z</published>
     <updated>2026-09-30T06:00:41.000Z</updated>
-    <summary type="text">一套设计语言和 61 条检测规则，用来发现 AI 界面的模板感。</summary>
+    <summary type="text">Impeccable 把产品面向谁、要解决什么问题和页面采用什么视觉风格分开记录，供编程助手生成和审查界面时参考。上线前可以用固定规则检查标题层级、行宽和间距，但检查通过并不代表用户就能顺利完成操作。</summary>
   </entry>
   <entry>
     <title>obsidian-skills：Obsidian 作者的 Agent Skill 集</title>
@@ -166,6 +166,6 @@
     <id>https://qingning.co/posts/project-obsidian-skills/</id>
     <published>2026-09-27T11:36:46.000Z</published>
     <updated>2026-09-28T16:26:14.000Z</updated>
-    <summary type="text">Obsidian 作者的 Agent Skill 集，教 Agent 正确使用 Obsidian 格式。</summary>
+    <summary type="text">obsidian-skills 把笔记语法、数据库视图和画布连线的规则分开，让助手按任务选用相应的文件格式。用表格批量生成项目笔记时，可以把项目名、状态和复盘日期逐行填进模板，字段名则要沿用知识库已有的约定。</summary>
   </entry>
 </feed>
