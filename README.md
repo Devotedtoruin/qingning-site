@@ -7,7 +7,7 @@
 
 ## 关于这个仓库
 
-本仓库只保存 **Astro 静态站点的发布产物**，不包含博客的文章源文件、组件或构建依赖。页面由私有源码仓库 `qingning-blog` 的 Astro 5 管线构建；Markdown / YAML 内容沿用 Hexo 兼容的元数据契约，生产托管不运行 Hexo、Node.js 或数据库。
+本仓库只保存 **Astro 静态站点的发布产物**，不包含博客的文章源文件、组件或构建依赖。页面由私有源码仓库 `qingning-blog` 的 Astro 7 管线构建；Markdown / YAML 内容沿用 Hexo 兼容的元数据契约，生产托管不运行 Hexo、Node.js 或数据库。
 
 自动更新链路：`qingning-blog/main` 推送 → `npm ci` → `npm run check` → 同步 `public/` → 自动提交至本仓库 `main` → GitHub Pages 发布。构建或检查失败时保留上一版站点；生成文件无变化时跳过提交。维护入口是源码仓库，发布流程保留本仓库的域名文件和 Pages 工作流。
 
